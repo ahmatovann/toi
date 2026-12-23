@@ -175,11 +175,11 @@ footer{background:var(--wine);color:var(--milk)}footer small{font-size:16px;opac
 </style>
 <section class="band" id="rsvp"><div class="in"><h2>Тойго келесизби?</h2><p>Мүмкүн болсо, эртерээк жооп берип коюңузчу.</p>
 <form id="f" novalidate>
-<fieldset><legend>Жообуңузду тандаңыз</legend><div class="ch"><label><input type="radio" name="a" id="yes">Кудай буюрса, келем</label><label><input type="radio" name="a" id="no">Тилекке каршы, келе албайм</label></div></fieldset>
-<label for="nm">Аты-жөнүңүз<input type="text" id="nm" autocomplete="name"></label>
-<label for="n">Канча киши келесиздер<select id="n"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
-<label for="w">Тилегиңиз же сурооңуз<textarea id="w" rows="3"></textarea></label>
-<div class="row"><a class="btn" id="wa" href="https://api.whatsapp.com/send" target="_blank" rel="noopener">WhatsApp аркылуу жооп берүү</a><button class="btn ghost" type="button" id="cp">Жоопту көчүрүү</button></div>
+<fieldset><legend>Жообуңузду тандаңыз</legend><div class="ch"><label><input type="radio" name="Жооп" id="yes" value="Келем">Кудай буюрса, келем</label><label><input type="radio" name="Жооп" id="no" value="Келе албайм">Тилекке каршы, келе албайм</label></div></fieldset>
+<label for="nm">Аты-жөнүңүз<input type="text" id="nm" name="Аты-жөнү" autocomplete="name"></label>
+<label for="n">Канча киши келесиздер<select id="n" name="Кишилердин саны"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label for="w">Тилегиңиз же сурооңуз<textarea id="w" name="Тилек же суроо" rows="3"></textarea></label>
+<div class="row"><button class="btn" type="submit" id="send">Жөнөтүү</button></div>
 <p id="msg" role="status"></p></form></div></section>
 <style>footer.band{padding-bottom:96px}
 #mu{position:fixed;z-index:15;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;border:1px solid #f0c3c3;background:var(--wine);display:flex;align-items:center;justify-content:center;gap:4px;padding:0;cursor:pointer;box-shadow:0 4px 16px #2c061066}
@@ -190,7 +190,7 @@ footer{background:var(--wine);color:var(--milk)}footer small{font-size:16px;opac
 </style>
 <button id="ap" type="button" aria-label="Токтотуу" hidden><svg class="pa" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2H8V18H4ZM12 2H16V18H12Z"/></svg><svg class="pl" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2L18 10L5 18Z"/></svg><span>Улантуу</span></button>
 <audio id="au" src="music.mp3" loop preload="auto"></audio><button id="mu" type="button" aria-label="Музыканы өчүрүү" hidden><i></i><i></i><i></i><span>Музыканы күйгүзүү</span></button>
-<footer class="band"><div class="in"><h2>Урматтоо менен, той ээлери</h2><small>Тойдун сааты жана так дареги кошумча айтылат.</small><p id="lm" role="status" style="min-height:1.5em;margin:14px auto 0;overflow-wrap:anywhere"></p><p class="row" style="margin:8px auto 0;justify-content:center;max-width:900px"><a class="btn sh1" id="share" target="_blank" rel="noopener" href="https://api.whatsapp.com/send">WhatsApp аркылуу жөнөтүү</a><a class="btn sh1" id="tg" target="_blank" rel="noopener" href="https://t.me/share/url">Telegram аркылуу жөнөтүү</a><button class="btn sh1" type="button" id="lk">Шилтемени көчүрүү</button><button class="btn" id="again" type="button" style="border-color:#e9b9bb">Катты кайра ачуу</button></p></div></footer>
+<footer class="band"><div class="in"><h2>Урматтоо менен, той ээлери</h2><small>Тойдун сааты жана так дареги кошумча айтылат.</small><p class="row" style="margin:8px auto 0;justify-content:center;max-width:900px"><button class="btn" id="again" type="button" style="border-color:#e9b9bb">Катты кайра ачуу</button></p></div></footer>
 
 <script>
 // Поле цветов, конверт и рамка из лилий: WebGL2 без библиотек
@@ -393,7 +393,7 @@ new IntersectionObserver((l,o)=>{if(l.some(e=>e.isIntersecting)){o.disconnect();
 {
 // ===== НАСТРОЙКИ =====
 const DATE = new Date('2027-01-06T00:00:00+06:00'); // дата и время свадьбы
-const PHONE = ''; // номер WhatsApp для ответов, только цифры: 996XXXXXXXXX. Пусто: гость сам выберет чат
+const RSVP_ENDPOINT = 'https://formsubmit.co/ajax/akmatalieva551@kstu.kg';
 // =====================
 const $=i=>document.getElementById(i), hero=$('hero');
 const PET='M0 0C-.62-.25-.56-1 0-1C.56-1 .62-.25 0 0Z';
@@ -444,10 +444,6 @@ $('yes').onchange=()=>{const b=$('yes').parentNode.getBoundingClientRect();burst
 // мягкое появление при прокрутке
 if(!calm&&'IntersectionObserver'in window){const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('sh');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
  document.querySelectorAll('.band>.in>:not(hr):not(form),#own>div,#cg>div,#prog li,#f>*').forEach(e=>{if(e.matches('#own,#cg,ol'))return;if(e.matches('h2'))e.innerHTML=`<span class="hw">${e.innerHTML}</span>`;e.classList.add('rv');io.observe(e)})}
-const LINK=location.href.split(/[?#]/)[0],INV='Урматтуу туугандар! Курбанов Имарали менен Курбанова Гулчийра сиздерди 2027-жылдын 6-январында Азимбек менен Акылайдын үйлөнүү тоюна чакырышат.';
-$('share').href='https://api.whatsapp.com/send?text='+encodeURIComponent(INV+' Чакыруу: '+LINK);
-$('tg').href='https://t.me/share/url?url='+encodeURIComponent(LINK)+'&text='+encodeURIComponent(INV);
-$('lk').onclick=async()=>{try{await navigator.clipboard.writeText(LINK);$('lm').textContent='Шилтеме көчүрүлдү.'}catch{$('lm').textContent=LINK}};
 // музыка: кат ачылганда башталат
 const au=$('au'),mu=$('mu');let want=true,blocked=false;
 document.addEventListener('click',e=>{if(blocked&&want&&!e.target.closest('#mu')){e.snd=true;play()}},true);
@@ -500,12 +496,15 @@ tick();setInterval(tick,1000);
 const text=()=>{const w=$('w').value.trim();
   return `Ассалому алейкум! Мен ${$('nm').value.trim()}. `+($('yes').checked?($('n').value=='1'?'Кудай буюрса, тойго келем.':`Кудай буюрса, тойго келебиз, ${$('n').value} кишибиз.`):'Тилекке каршы, тойго келе албайм.')+(w?` ${w}`:'')};
 const ok=()=>{if(!$('yes').checked&&!$('no').checked){$('msg').textContent='Адегенде келер-келбесиңизди тандаңыз.';return false}if($('nm').value.trim())return $('msg').textContent='',true;$('msg').textContent='Аты-жөнүңүздү жазып коюңузчу.';$('nm').focus();return false};
-$('f').onsubmit=e=>e.preventDefault();
 $('f').onchange=()=>{$('n').disabled=$('no').checked};
-const wl=()=>{$('wa').href='https://api.whatsapp.com/send?'+(PHONE?`phone=${PHONE}&`:'')+'text='+encodeURIComponent(text())};
-$('f').addEventListener('input',wl);wl();
-$('wa').onclick=e=>{if(!ok())e.preventDefault();else wl()};
-$('cp').onclick=async()=>{if(!ok())return;try{await navigator.clipboard.writeText(text());$('msg').textContent='Жооп көчүрүлдү, аны бизге каалаган мессенджерден жөнөтүңүз.'}catch{$('msg').textContent=text()}};
+$('f').onsubmit=async e=>{e.preventDefault();if(!ok())return;
+  const button=$('send');button.disabled=true;$('msg').textContent='Жөнөтүлүүдө…';
+  const data=Object.fromEntries(new FormData($('f')));data._subject='Тойго жооп';
+  try{const response=await fetch(RSVP_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+    const result=await response.json();if(!response.ok||String(result.success)!=='true')throw new Error('send');
+    $('msg').textContent='Жообуңуз жөнөтүлдү. Рахмат!';$('f').reset();$('n').disabled=false;
+  }catch{$('msg').textContent='Жооп жөнөтүлгөн жок. Кайра аракет кылыңыз.'}finally{button.disabled=false}
+};
 }
 </script>
 
