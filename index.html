@@ -5,8 +5,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Азимбек менен Акылайдын үйлөнүү тою">
 <meta property="og:description" content="Курбанов Имарали менен Курбанова Гулчийра сиздерди тойго чакырышат. 6-январь, 2027-жыл, Бишкек шаары.">
-<meta property="og:url" content="https://tfatima29.github.io/toi/">
-<meta property="og:image" content="https://tfatima29.github.io/toi/preview.jpg">
+<meta property="og:url" content="https://ahmatovann.github.io/toi/">
+<meta property="og:image" content="https://ahmatovann.github.io/toi/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -488,9 +488,9 @@ $('dn').onclick=()=>{$('pair').scrollIntoView();seen.add('full');if(auto){seen.a
 $('again').onclick=()=>{auto=false;ap.hidden=true;full.hidden=true;full.classList.remove('in');hero.classList.remove('open');hero.hidden=false;window.FIELD?.reset();root.classList.add('lock');scrollTo({top:0,behavior:'instant'})};
 $('scene').onclick=$('fld')?$('fld').onclick=open:open;
 
-{const y=DATE.getFullYear(),m=DATE.getMonth(),n=new Date(y,m+1,0).getDate(),o=(new Date(y,m,1).getDay()+6)%7;
+{const calendarDate=new Date(2027,0,6),y=calendarDate.getFullYear(),m=calendarDate.getMonth(),n=new Date(y,m+1,0).getDate(),o=(new Date(y,m,1).getDay()+6)%7;
 $('cal').innerHTML=['ДШ','ШШ','ШР','БШ','ЖМ','ИШ','ЖК'].map((w,i)=>`<span class="w${i==6?' su':''}">${w}</span>`).join('')+'<span></span>'.repeat(o)+
- Array.from({length:n},(_,i)=>i+1).map(k=>k==DATE.getDate()?`<span class="on"><svg viewBox="0 0 54 50"><path d="M27 48C8 34 1 25 1 15C1 6 8 1 15 1C20 1 25 4 27 9C29 4 34 1 39 1C46 1 53 6 53 15C53 25 46 34 27 48Z" fill="#7d1c35"/></svg><em>${k}</em></span>`:`<span${(o+k)%7==0?' class="su"':''}>${k}</span>`).join('')}
+ Array.from({length:n},(_,i)=>i+1).map(k=>k==calendarDate.getDate()?`<span class="on"><svg viewBox="0 0 54 50"><path d="M27 48C8 34 1 25 1 15C1 6 8 1 15 1C20 1 25 4 27 9C29 4 34 1 39 1C46 1 53 6 53 15C53 25 46 34 27 48Z" fill="#7d1c35"/></svg><em>${k}</em></span>`:`<span${(o+k)%7==0?' class="su"':''}>${k}</span>`).join('')}
 const tick=()=>{const t=Math.max(0,Math.floor((DATE-Date.now())/1000));
   if(!t)$('ct').textContent='той күнү келди';
   [t/86400,t/3600%24,t/60%60,t%60].forEach((v,i)=>{v=Math.floor(v);$(['d','h1','m','s'][i]).textContent=v});
