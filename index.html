@@ -173,6 +173,7 @@ input[type=text],select,textarea{display:block;width:100%;min-height:50px;margin
 .sh1{background:var(--milk);color:var(--wine)}.sh1:hover{background:#f6d9cf}
 footer{background:var(--wine);color:var(--milk)}footer small{font-size:16px;opacity:.85}
 </style>
+<section class="band" id="message"><div class="in"><h2>Билдирүү</h2><form id="message-form"><label>Аты-жөнүңүз<input name="Аты-жөнү" id="guest-name" required autocomplete="name" type="text"></label><label>Билдирүү<textarea name="Билдирүү" id="guest-message" required rows="4"></textarea></label><div class="row"><button class="btn" type="submit" id="message-send">Жөнөтүү</button></div><p id="message-status" role="status"></p></form></div></section>
 <style>footer.band{padding-bottom:96px}
 #mu{position:fixed;z-index:15;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;border:1px solid #f0c3c3;background:var(--wine);display:flex;align-items:center;justify-content:center;gap:4px;padding:0;cursor:pointer;box-shadow:0 4px 16px #2c061066}
 #mu[hidden],#mu span{display:none}#mu.ask{width:auto;padding:0 18px;border-radius:26px;color:var(--milk);font:600 19px/1 Cormorant,Georgia,serif;background:var(--wine);animation:pulse 2.4s ease-out infinite}#mu.ask span{display:block;margin-left:6px}body:has(#mu.ask) #dn{opacity:0;pointer-events:none}#mu i{width:4px;height:20px;border-radius:2px;background:var(--milk);transform:scaleY(.25)}#mu.on i{animation:eq 1s ease-in-out infinite alternate}#mu.on i:nth-child(2){animation-delay:-.45s}#mu.on i:nth-child(3){animation-delay:-.8s}
@@ -436,6 +437,14 @@ if(!calm&&'IntersectionObserver'in window){const io=new IntersectionObserver(l=>
  document.querySelectorAll('.band>.in>:not(hr):not(form),#own>div,#cg>div,#prog li,#f>*').forEach(e=>{if(e.matches('#own,#cg,ol'))return;if(e.matches('h2'))e.innerHTML=`<span class="hw">${e.innerHTML}</span>`;e.classList.add('rv');io.observe(e)})}
 // музыка: кат ачылганда башталат
 const au=$('au'),mu=$('mu');let want=true,blocked=false;
+const messageForm=$('message-form');
+messageForm.onsubmit=async event=>{event.preventDefault();const button=$('message-send'),status=$('message-status');button.disabled=true;status.textContent='Жөнөтүлүүдө…';
+  const data=Object.fromEntries(new FormData(messageForm));data._subject='Тойго билдирүү';
+  try{const response=await fetch('https://formsubmit.co/ajax/akmatalieva551@kstu.kg',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+    const result=await response.json();if(!response.ok||String(result.success)!=='true')throw new Error('send');
+    status.textContent='Билдирүү жөнөтүлдү. Рахмат!';messageForm.reset();
+  }catch{status.textContent='Билдирүү жөнөтүлгөн жок. Кайра аракет кылыңыз.'}finally{button.disabled=false}
+};
 document.addEventListener('click',e=>{if(blocked&&want&&!e.target.closest('#mu')){e.snd=true;play()}},true);
 const face=()=>{const on=!au.paused;mu.classList.toggle('on',on);mu.setAttribute('aria-label',on?'Музыканы өчүрүү':'Музыканы күйгүзүү')};
 const play=()=>{mu.hidden=false;au.play().then(()=>{blocked=false},e=>{if(e.name=='NotAllowedError')blocked=true}).then(()=>{mu.classList.toggle('ask',blocked);face()})};
