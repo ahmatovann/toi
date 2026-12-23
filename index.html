@@ -173,14 +173,6 @@ input[type=text],select,textarea{display:block;width:100%;min-height:50px;margin
 .sh1{background:var(--milk);color:var(--wine)}.sh1:hover{background:#f6d9cf}
 footer{background:var(--wine);color:var(--milk)}footer small{font-size:16px;opacity:.85}
 </style>
-<section class="band" id="rsvp"><div class="in"><h2>Тойго келесизби?</h2><p>Мүмкүн болсо, эртерээк жооп берип коюңузчу.</p>
-<form id="f" novalidate>
-<fieldset><legend>Жообуңузду тандаңыз</legend><div class="ch"><label><input type="radio" name="Жооп" id="yes" value="Келем">Кудай буюрса, келем</label><label><input type="radio" name="Жооп" id="no" value="Келе албайм">Тилекке каршы, келе албайм</label></div></fieldset>
-<label for="nm">Аты-жөнүңүз<input type="text" id="nm" name="Аты-жөнү" autocomplete="name"></label>
-<label for="n">Канча киши келесиздер<select id="n" name="Кишилердин саны"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
-<label for="w">Тилегиңиз же сурооңуз<textarea id="w" name="Тилек же суроо" rows="3"></textarea></label>
-<div class="row"><button class="btn" type="submit" id="send">Жөнөтүү</button></div>
-<p id="msg" role="status"></p></form></div></section>
 <style>footer.band{padding-bottom:96px}
 #mu{position:fixed;z-index:15;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;border:1px solid #f0c3c3;background:var(--wine);display:flex;align-items:center;justify-content:center;gap:4px;padding:0;cursor:pointer;box-shadow:0 4px 16px #2c061066}
 #mu[hidden],#mu span{display:none}#mu.ask{width:auto;padding:0 18px;border-radius:26px;color:var(--milk);font:600 19px/1 Cormorant,Georgia,serif;background:var(--wine);animation:pulse 2.4s ease-out infinite}#mu.ask span{display:block;margin-left:6px}body:has(#mu.ask) #dn{opacity:0;pointer-events:none}#mu i{width:4px;height:20px;border-radius:2px;background:var(--milk);transform:scaleY(.25)}#mu.on i{animation:eq 1s ease-in-out infinite alternate}#mu.on i:nth-child(2){animation-delay:-.45s}#mu.on i:nth-child(3){animation-delay:-.8s}
@@ -393,7 +385,6 @@ new IntersectionObserver((l,o)=>{if(l.some(e=>e.isIntersecting)){o.disconnect();
 {
 // ===== НАСТРОЙКИ =====
 const DATE = new Date('2027-01-06T00:00:00+06:00'); // дата и время свадьбы
-const RSVP_ENDPOINT = 'https://formsubmit.co/ajax/akmatalieva551@kstu.kg';
 // =====================
 const $=i=>document.getElementById(i), hero=$('hero');
 const PET='M0 0C-.62-.25-.56-1 0-1C.56-1 .62-.25 0 0Z';
@@ -440,7 +431,6 @@ $('stars').innerHTML=[[96,232,9],[508,226,12],[548,330,8],[40,390,11],[470,196,7
 const burst=(x,y,n)=>{if(calm||!root.animate)return;for(let i=0;i<n;i++){const p=document.createElement('i'),a=Math.random()*6.28,d=60+Math.random()*170;p.className='fly1';p.style.cssText=`left:${x}px;top:${y}px;background:${[...pink,...cream][i%8]}`;document.body.append(p);
  p.animate([{transform:'scale(.3)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d-40}px) rotate(${a*90}deg)`,opacity:1,offset:.4,easing:'ease-in'},{transform:`translate(${Math.cos(a)*d*1.3}px,${Math.sin(a)*d+280}px) rotate(${a*200}deg)`,opacity:0}],{duration:1900+Math.random()*900,easing:'cubic-bezier(.1,.7,.3,1)'}).onfinish=()=>p.remove()}};
 full.onclick=e=>{if(!e.target.closest('#dn'))burst(e.clientX,e.clientY,14)};
-$('yes').onchange=()=>{const b=$('yes').parentNode.getBoundingClientRect();burst(b.left+b.width/2,b.top+b.height/2,36)};
 // мягкое появление при прокрутке
 if(!calm&&'IntersectionObserver'in window){const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('sh');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
  document.querySelectorAll('.band>.in>:not(hr):not(form),#own>div,#cg>div,#prog li,#f>*').forEach(e=>{if(e.matches('#own,#cg,ol'))return;if(e.matches('h2'))e.innerHTML=`<span class="hw">${e.innerHTML}</span>`;e.classList.add('rv');io.observe(e)})}
@@ -462,7 +452,7 @@ const STOPS=[['full',5],['pair',5],['count',4],['mood',3]]; // остановк�
 const ap=$('ap');let auto=false,pos=0,hold=0,prev=0,seen=new Set();
 const apFace=()=>{ap.classList.toggle('off',!auto);ap.setAttribute('aria-label',auto?'Токтотуу':'Улантуу')};
 const topOf=e=>e.getBoundingClientRect().top+scrollY;
-const endY=()=>Math.min(topOf($('rsvp')),root.scrollHeight-innerHeight);
+const endY=()=>Math.min(topOf(document.querySelector('footer')),root.scrollHeight-innerHeight);
 const glide=n=>{if(!auto)return;const dt=Math.max(0,(n-prev)/1000||0),e=Math.min(.25,dt);prev=n;
   if(hold>0){hold-=Math.min(2,dt);pos=scrollY}else{
     let to=pos+innerHeight/PACE*e;
@@ -493,18 +483,6 @@ const tick=()=>{const t=Math.max(0,Math.floor((DATE-Date.now())/1000));
   [...$('rod').children].forEach((p,i)=>p.classList.toggle('on',i<t%60))};
 tick();setInterval(tick,1000);
 
-const text=()=>{const w=$('w').value.trim();
-  return `Ассалому алейкум! Мен ${$('nm').value.trim()}. `+($('yes').checked?($('n').value=='1'?'Кудай буюрса, тойго келем.':`Кудай буюрса, тойго келебиз, ${$('n').value} кишибиз.`):'Тилекке каршы, тойго келе албайм.')+(w?` ${w}`:'')};
-const ok=()=>{if(!$('yes').checked&&!$('no').checked){$('msg').textContent='Адегенде келер-келбесиңизди тандаңыз.';return false}if($('nm').value.trim())return $('msg').textContent='',true;$('msg').textContent='Аты-жөнүңүздү жазып коюңузчу.';$('nm').focus();return false};
-$('f').onchange=()=>{$('n').disabled=$('no').checked};
-$('f').onsubmit=async e=>{e.preventDefault();if(!ok())return;
-  const button=$('send');button.disabled=true;$('msg').textContent='Жөнөтүлүүдө…';
-  const data=Object.fromEntries(new FormData($('f')));data._subject='Тойго жооп';
-  try{const response=await fetch(RSVP_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
-    const result=await response.json();if(!response.ok||String(result.success)!=='true')throw new Error('send');
-    $('msg').textContent='Жообуңуз жөнөтүлдү. Рахмат!';$('f').reset();$('n').disabled=false;
-  }catch{$('msg').textContent='Жооп жөнөтүлгөн жок. Кайра аракет кылыңыз.'}finally{button.disabled=false}
-};
 }
 </script>
 
