@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ky"><head><meta charset="utf-8">
+<title>Азимбек менен Акылай</title>
+<meta name="description" content="Курбанов Имарали менен Курбанова Гулчийра сиздерди үйлөнүү тоюна чакырышат. 6-январь, 2027-жыл.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Азимбек менен Акылайдын үйлөнүү тою">
+<meta property="og:description" content="Курбанов Имарали менен Курбанова Гулчийра сиздерди тойго чакырышат. 6-январь, 2027-жыл, Бишкек шаары.">
+<meta property="og:url" content="https://tfatima29.github.io/toi/">
+<meta property="og:image" content="https://tfatima29.github.io/toi/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Amiri&family=Cormorant:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blush:#f0cfcd;--wine:#5e1226;--deep:#430a1a;--olive:#4f5a30;--milk:#fffaf6;--ink:#33101a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--blush);color:var(--ink);font:500 20px/1.5 Cormorant,Georgia,serif;overflow-x:clip}
+.band{padding:clamp(56px,8vw,104px) max(5vw,20px);text-align:center}
+.in{max-width:1080px;margin:auto}
+h2{font:400 clamp(44px,7vw,68px)/1.1 "Great Vibes",cursive;margin:0 0 20px;text-wrap:balance}
+p{margin:0 auto 14px;max-width:34em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 32px;border:1px solid var(--wine);border-radius:30px;background:var(--wine);color:var(--milk);font:600 20px/1.2 Cormorant,Georgia,serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--deep)}:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px 8px 28px;position:relative;overflow:hidden;background:radial-gradient(circle at 35% 25%,#fae6e2,#f0cfcd 55%,#e2b3b3)}
+#scene{display:block;width:min(100%,calc((100svh - 110px)*.94));height:auto;cursor:pointer;overflow:visible}
+#scene text{text-anchor:middle;fill:var(--ink);font-family:Cormorant,Georgia,serif;font-weight:600}
+#scene .s{font-family:"Great Vibes",cursive;font-weight:400}
+#hi,#seal,#flap,#lin,#card,.fl{transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .4s}
+#seal{transform-origin:300px 440px}#flap,#lin{transform-origin:300px 270px}
+#flap{transition:transform .45s ease-in .35s}#lin{transform:scaleY(0);transition:transform .5s ease-out .8s}
+#card{transition:transform 1.2s cubic-bezier(.2,.8,.2,1) 1.2s}
+.fl{transform:scale(0)}
+.open #hi{opacity:0}.ha,.hb{transform-origin:300px 440px;transition:transform .7s cubic-bezier(.4,0,.8,.6)}.open .ha{transform:translate(-46px,70px) rotate(-38deg)}.open .hb{transform:translate(46px,76px) rotate(34deg)}
+.open #seal{opacity:0;transition:opacity .35s .4s}
+#stars path{fill:#fff6e6;animation:tw 2.6s ease-in-out infinite both;transform-box:fill-box;transform-origin:center}@keyframes tw{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}.open #stars{opacity:0;transition:opacity .3s}
+#go{animation:pulse 2.4s ease-out infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 #5e122670}70%,100%{box-shadow:0 0 0 18px #5e122600}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}h2.rv{transform:none;opacity:1}.hw{display:inline-block;padding:0 .15em}.rv .hw{clip-path:inset(-30% 100% -40% -8%);transition:clip-path 1.5s cubic-bezier(.5,0,.3,1) .1s}
+.rv.sh{opacity:1;transform:none}h2.rv.sh .hw{clip-path:inset(-30% -8% -40% -8%)}
+.fly1{position:fixed;z-index:20;width:16px;height:20px;border-radius:80% 10% 70% 30%;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.rv,.rv .hw{opacity:1;transform:none;clip-path:none}#stars{display:none}}
+.open #flap{transform:scaleY(0)}.open #lin{transform:scaleY(1)}
+.open #card{transform:translateY(-205px)}.open .fl,.in .fl{transform:scale(1)}
+.open #scene{cursor:default}.open #go{opacity:0;pointer-events:none}#go{transition:opacity .4s}
+#hero[hidden],#full[hidden]{display:none}.lock{overflow:hidden}
+@media(max-aspect-ratio:4/5){#hero{gap:30px}#scene{width:min(108vw,640px);margin-inline:-4vw;flex:none}#go{font-size:22px;min-height:58px}}
+.petal{position:absolute;top:-30px;width:16px;height:20px;border-radius:80% 10% 70% 30%;opacity:0;pointer-events:none}
+.open .petal,.in .petal{animation:fall 7s linear 1.8s 2 both}
+@keyframes fall{0%{opacity:0;transform:none}10%,80%{opacity:.9}100%{opacity:0;transform:translate(70px,105vh) rotate(420deg)}}
+</style>
+<style>
+#fld,#ttl{display:none}.fld #scene{display:none}.fld .petal{display:none}
+#hero.fld{padding:0;background:#eab9b0;justify-content:flex-end}.fld #fld{display:block;position:absolute;inset:0;width:100%;height:100%}
+.fld #ttl{display:block;position:absolute;left:0;right:0;top:clamp(28px,8svh,84px);text-align:center;transition:opacity .6s;padding:0 16px}
+#ttl p{margin:0 auto;font-weight:600;font-size:clamp(20px,2.6vw,25px)}#ttl div{font:400 clamp(52px,min(14vw,11svh),88px)/1.15 "Great Vibes",cursive;color:var(--wine)}
+.fld #go{position:relative;margin-bottom:clamp(26px,6svh,60px);box-shadow:0 8px 26px #2c061066}.open #ttl{opacity:0}
+</style>
+<header id="hero"><canvas id="fld" aria-hidden="true"></canvas><div id="ttl"><p>Урматтуу конок, бул кат сизге</p><div>Тойго чакыруу</div></div>
+<svg id="scene" viewBox="0 0 600 640" role="img" aria-label="Азимбек менен Акылайдын тоюна чакыруу каты, 2027-жылдын 6-январы">
+<defs>
+<linearGradient id="g1" x2=".3" y2="1"><stop stop-color="#7d1c35"/><stop offset="1" stop-color="#5e1226"/></linearGradient>
+<linearGradient id="g2" x2="0" y2="1"><stop stop-color="#8a2440"/><stop offset="1" stop-color="#6b162d"/></linearGradient>
+<radialGradient id="wax" cx=".35" cy=".3"><stop stop-color="#fffdf8"/><stop offset=".7" stop-color="#ecdcd0"/><stop offset="1" stop-color="#c9b1a5"/></radialGradient>
+</defs>
+<ellipse cx="300" cy="606" rx="262" ry="16" fill="#a86a70" opacity=".45"/>
+<g id="hi"><text x="300" y="82" font-size="27">Урматтуу конок, бул кат сизге</text><text class="s" x="300" y="160" font-size="62">Тойго чакыруу</text></g>
+<path id="lin" d="M50 270L285 96Q300 85 315 96L550 270Z" fill="url(#horn)" stroke="#7d1c35" stroke-width="7" stroke-linejoin="round"/>
+<rect x="50" y="270" width="500" height="330" rx="8" fill="#360814"/>
+<g id="card"><rect x="134" y="279" width="340" height="318" fill="#360814" opacity=".25"/><rect x="130" y="275" width="340" height="320" rx="4" fill="#fffaf6"/><rect x="141" y="286" width="318" height="300" fill="none" stroke="#7d1c35"/>
+<text x="300" y="318" font-size="20">Той ээлери</text>
+<text class="s" x="300" y="362" font-size="38">Курбанов Имарали</text><text class="s" x="300" y="392" font-size="25">менен</text><text class="s" x="300" y="430" font-size="38">Курбанова Гулчийра</text>
+<text x="300" y="464" font-size="19">сиздерди үйлөнүү тоюна чакырышат</text><text x="300" y="502" font-size="30">06.01.2027</text></g>
+<path d="M50 270L300 385L550 270V592Q550 600 542 600H58Q50 600 50 592Z" fill="url(#g1)"/>
+<path d="M53 597L278 404Q300 388 322 404L547 597" fill="#6d172f" stroke="#8f2c48" stroke-width="2"/>
+<g id="flap"><path d="M50 276L280 452Q300 466 320 452L550 276Z" fill="#2c0610" opacity=".4"/><path d="M50 270L280 443Q300 457 320 443L550 270Z" fill="url(#g2)" stroke="#a03a56" stroke-width="2"/><path d="M84 282L286 432Q300 442 314 432L516 282" fill="none" stroke="#e9b9bb" stroke-width="3" stroke-linecap="round" stroke-dasharray=".1 9"/></g>
+<g id="flowers"></g>
+<g id="stars"></g><clipPath id="ka"><path d="M200 340H304L292 400L308 430L291 458L303 540H200Z"/></clipPath><clipPath id="kb"><path d="M400 340H304L292 400L308 430L291 458L303 540H400Z"/></clipPath>
+<g id="seal"><g class="ha"><g clip-path="url(#ka)"><g id="sl"><path d="M300 392c14-3 24 4 33 11 12 7 16 19 16 32 2 13-2 25-12 34-9 11-22 16-36 15-14 2-27-3-36-14-11-9-14-21-13-35-1-13 5-24 15-31 9-9 19-14 33-12z" fill="#2c0610" opacity=".35" transform="translate(3 6)"/><path d="M300 392c14-3 24 4 33 11 12 7 16 19 16 32 2 13-2 25-12 34-9 11-22 16-36 15-14 2-27-3-36-14-11-9-14-21-13-35-1-13 5-24 15-31 9-9 19-14 33-12z" fill="url(#wax)"/><circle cx="300" cy="438" r="35" fill="none" stroke="#bfa598" stroke-width="2"/><text class="s" x="300" y="447" font-size="25" style="fill:#7d1c35;font-family:Great Vibes,cursive;font-weight:400;text-anchor:middle">А&amp;А</text></g></g></g><g class="hb"><g clip-path="url(#kb)"><use href="#sl"/></g></g></g>
+</svg>
+<button class="btn" id="go" type="button">Чакырууну ачуу</button>
+</header>
+
+<style>
+#full{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;overflow:hidden;background:var(--milk);text-align:center;outline:0;padding:64px 34px 104px}
+#full.fly{position:fixed;z-index:9;min-height:0;padding:0;box-shadow:0 14px 50px #2c061055}
+#full::before,#full::after{content:"";position:absolute;pointer-events:none;border:1px solid var(--wine);inset:12px}
+#full::after{inset:18px;border:3px double #b9808c}
+#in{position:relative;z-index:1;flex:none;width:min(100vw - 60px,720px)}
+#in p{font-size:clamp(18px,5.4vw,26px);font-weight:600;margin-bottom:0}
+#in h1{font:400 clamp(28px,min(9.7vw,11svh),88px)/1.3 "Great Vibes",cursive;margin:clamp(10px,3svh,30px) 0;color:var(--wine)}
+#in h1 span{display:block;white-space:nowrap}#in h1 small{display:block;font-size:.5em;line-height:1.1}
+#in p.dt{margin-top:clamp(12px,3.5svh,32px);font-size:clamp(30px,5vw,44px);line-height:1.3}
+.cor{position:absolute;width:clamp(110px,min(42vw,30svh),330px);overflow:visible}.c1{right:0;top:0;transform:rotate(180deg)}.c2{left:0;bottom:0}
+#dn{white-space:nowrap;position:absolute;z-index:2;bottom:28px;left:50%;transform:translateX(-50%);min-height:48px;padding:4px 16px;border:0;background:none;color:var(--wine);font:600 19px/1.2 Cormorant,Georgia,serif;cursor:pointer;opacity:0;transition:opacity .6s .6s}
+#dn svg{display:block;margin:4px auto 0;animation:bob 1.8s ease-in-out infinite}.in #dn{opacity:1}
+@keyframes bob{50%{transform:translateY(6px)}}
+@media(max-height:480px){#full{padding-block:36px 84px}}
+</style>
+<section id="full" tabindex="-1" hidden>
+<svg class="cor c1" viewBox="0 0 200 200" aria-hidden="true"></svg><svg class="cor c2" viewBox="0 0 200 200" aria-hidden="true"></svg>
+<div id="in"><p>Той ээлери</p><h1><span>Курбанов Имарали</span><small>менен</small><span>Курбанова Гулчийра</span></h1><p>сиздерди үйлөнүү тоюна чакырышат</p><p class="dt">6-январь, 2027-жыл</p><p>шаршемби, Бишкек шаары</p></div>
+<button id="dn" type="button">Төмөн карай<svg width="26" height="14" aria-hidden="true"><path d="M2 2L13 12L24 2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+</section>
+
+<style>
+#pair{background:radial-gradient(ellipse at 50% 50%,#6d1a34,#380a19 70%,#26060f);display:flex;justify-content:center;overflow:hidden}
+#lil{display:block;width:100%;height:100svh;min-height:520px;max-height:1000px;touch-action:pan-y}
+#cp2{padding:90px 20px;text-align:center;color:var(--milk);font:400 clamp(60px,12vw,110px)/1.1 "Great Vibes",cursive}
+</style>
+<section id="pair"><canvas id="lil" role="img" aria-label="Азимбек менен Акылай. Эки жүрөк, бир түтүн. 06.01.2027. Ысымдарды лилиялар курчап турат."></canvas><div id="cp2" hidden>Азимбек<br>менен<br>Акылай</div></section>
+<style>
+#day{background:var(--wine);color:var(--milk)}#day .big{font-size:clamp(24px,3.4vw,32px);line-height:1.35}
+.orn{height:40px;background:var(--olive)}.orn svg{display:block;width:100%;height:40px}
+#count{background:var(--olive);color:var(--milk)}
+#cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center;max-width:980px;margin:auto}
+#dt h2{font:600 clamp(40px,6vw,58px)/1.1 Cormorant,serif;font-variant-numeric:lining-nums;margin:0 0 6px}#dt p{font-size:clamp(21px,2.6vw,25px);margin:0 auto 20px}
+#cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));max-width:400px;margin:auto;padding:16px 12px;border-radius:14px;background:var(--milk);color:var(--ink);font-size:21px;font-weight:600;font-variant-numeric:lining-nums}
+#cal span{display:grid;place-items:center;height:44px;position:relative}#cal .w{font-size:16px;color:#7a5560}#cal .su{color:#a5273f}
+#cal .on{color:var(--milk);font-size:22px}#cal .on svg{position:absolute;width:54px;height:50px;animation:beat 1.6s ease-in-out infinite}#cal .on em{position:relative;font-style:normal;top:-1px}
+@keyframes beat{0%,40%,100%{transform:none}12%{transform:scale(1.16)}24%{transform:scale(1.02)}}
+#dial{display:block;width:min(100%,430px);margin:auto}#dial text{text-anchor:middle;font-family:Cormorant,Georgia,serif;font-weight:600;fill:var(--wine);font-variant-numeric:lining-nums}
+#rod path{stroke:#8d9764;stroke-width:5;stroke-linecap:round;transition:stroke .3s}#rod .on{stroke:#f6d9cf}
+#hms{display:flex;justify-content:center;gap:clamp(18px,5vw,40px);margin-top:18px}#hms b{display:block;font-size:clamp(38px,6vw,52px);line-height:1;font-variant-numeric:lining-nums tabular-nums;min-width:1.4em}
+@media(max-width:640px){#cg{grid-template-columns:minmax(0,1fr);gap:34px}}
+#own{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:860px;margin:10px auto 0}
+#own>div{padding:26px 14px}#own small{display:block;font-size:20px;color:#efbfc3;margin-bottom:8px}#own b{display:block;font-size:clamp(27px,3.6vw,36px);line-height:1.35;font-weight:600}
+#own .todo{border:2px dashed #f0c98f;border-radius:14px;background:#74203a}#own .todo b{color:#ffe3b5}#own i{display:block;margin-top:10px;font-size:18px}
+@media(max-width:640px){#own{grid-template-columns:minmax(0,1fr)}}
+.bis{font:400 clamp(34px,6vw,54px)/1.6 Amiri,serif;margin-bottom:0}.ar{font:400 clamp(26px,4.4vw,40px)/2 Amiri,serif;max-width:24em;margin:22px auto 10px;text-wrap:balance}.ayat{margin:0 auto;max-width:30em;font-size:clamp(22px,3vw,28px);line-height:1.4}#day hr{width:120px;border:0;border-top:1px solid #d79aa4;margin:44px auto}.ayat cite{display:block;margin-top:10px;font-size:18px;font-style:normal}
+#bata{background:var(--blush)}#bata svg{display:block;width:min(100%,340px);margin:0 auto 24px}#bata .t{font-size:clamp(24px,3.4vw,34px);line-height:1.45;max-width:26em}
+</style>
+<div class="orn"><svg aria-hidden="true"><defs><pattern id="horn" width="44" height="40" patternUnits="userSpaceOnUse"><rect width="44" height="40" fill="#4f5a30"/><g fill="none" stroke="#c9c794" stroke-width="2.2" stroke-linecap="round"><path id="h" d="M22 36V18C22 5 7 5 7 15C7 22 15 22 14 16"/><path d="M22 36V18C22 5 37 5 37 15C37 22 29 22 30 16"/></g></pattern></defs><rect width="100%" height="40" fill="url(#horn)"/></svg></div>
+<section class="band" id="day"><div class="in"><p class="bis" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ</p><p>Бисмиллахир рахманир рахим</p>
+<p class="ar" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+<blockquote class="ayat">Анын белгилеринин бири: силерге өзүңөрдөн жубайларды жаратты, алардан бейпилдик тапсын деп, араңарга сүйүү менен ырайым салды.<cite>«Рум» сүрөсү, 21-аяттын мааниси</cite></blockquote>
+<hr><h2>Урматтуу коноктор!</h2>
+<p class="big">Сиздерди балдарыбыз Азимбек менен Акылайдын үйлөнүү тоюна чын жүрөктөн чакырабыз. Келип, ак батаңыздарды берип, кубанычыбызды бөлүшүңүздөр.</p></div></section>
+<section class="band" id="count"><div class="in"><div id="cg"><div id="dt"><h2>6-январь, 2027-жыл</h2><p>шаршемби, Бишкек шаары</p><div id="cal" role="img" aria-label="2027-жылдын январь айынын календары, 6-январь белгиленген"></div></div>
+<div><svg id="dial" viewBox="-200 -200 400 400" role="img" aria-label="Түндүк түрүндөгү саат: тойго чейин канча калганын көрсөтөт"><g id="rod"></g><circle r="146" fill="#fffaf6" stroke="#5e1226" stroke-width="20"/><circle r="146" fill="none" stroke="#c4747c" stroke-width="2" stroke-dasharray="2 9"/><g fill="none" stroke="#c98289" stroke-width="7"><path id="tb" d="M-128-46Q0 4 128-46M-136 0H136M-128 46Q0-4 128 46"/><use href="#tb" transform="rotate(90)"/></g><circle r="78" fill="#fffaf6" stroke="#5e1226" stroke-width="6"/><text y="14" font-size="74" id="d">0</text><text y="46" font-size="25" id="ct">күн калды</text></svg>
+<div id="hms"><div><b id="h1">0</b>саат</div><div><b id="m">0</b>мүнөт</div><div><b id="s">0</b>секунд</div></div></div></div></div></section>
+
+<style>
+#mood{background:var(--milk)}
+#mood ul{list-style:none;margin:34px auto 0;max-width:760px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+#mood svg{display:block;width:112px;height:112px;margin:0 auto 12px}#mood b{display:block;font-size:28px;line-height:1.25;color:var(--wine);margin-bottom:4px}
+@media(max-width:700px){#mood ul{grid-template-columns:minmax(0,1fr);gap:34px}}
+#dress{background:#e3b5b5}
+</style>
+<section class="band" id="mood"><div class="in"><h2>Жакшы маанай менен</h2><p>Тойго келерде эки нерсени ала келиңиз:</p><ul>
+<li><svg viewBox="0 0 112 112" aria-hidden="true"><g stroke="#dc9297" stroke-width="6" stroke-linecap="round"><path d="M56 6V18M56 94V106M6 56H18M94 56H106M21 21L29 29M83 83L91 91M91 21L83 29M29 83L21 91"/></g><circle cx="56" cy="56" r="29" fill="#f3c9a0" stroke="#5e1226" stroke-width="3"/><path d="M42 60Q56 77 70 60" fill="none" stroke="#5e1226" stroke-width="3.5" stroke-linecap="round"/><path d="M43 50Q47 45 51 50M61 50Q65 45 69 50" fill="none" stroke="#5e1226" stroke-width="3.5" stroke-linecap="round"/></svg><b>Жакшы маанай</b>Күлкүңүздү жана кубанычыңызды ала келиңиз. Сиз күлсөңүз, той жарык болот.</li>
+<li><svg viewBox="0 0 112 112" aria-hidden="true"><path d="M56 100C22 74 8 56 8 36C8 18 22 8 35 8C45 8 53 14 56 23C59 14 67 8 77 8C90 8 104 18 104 36C104 56 90 74 56 100Z" fill="#8f1f3a" stroke="#5e1226" stroke-width="3"/><path d="M56 76V50C56 32 36 32 36 45C36 54 47 54 46 46M56 76V50C56 32 76 32 76 45C76 54 65 54 66 46" fill="none" stroke="#fbe6d8" stroke-width="4" stroke-linecap="round"/></svg><b>Ак тилек</b>Жаштарга чын дилден айткан батаңыз биз үчүн эң чоң белек.</li></ul></div></section>
+<section class="band" id="dress"><div class="in"><h2>Жаш жубайларга дуба</h2><p>Пайгамбарыбыз (с.а.в.) үйлөнгөн адамга мындай дуба кылчу:</p>
+<p class="ar" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+<p>Баракаллаху лака, ва барака алайка, ва жамаъа байнакума фи хойр.</p>
+<blockquote class="ayat">Аллах сага берекет берсин, берекетин үстүңө төксүн жана экөөңөрдү жакшылыкта бириктирсин.<cite>Тирмизи, 1091; Абу Дауд, 2130. Хадистин мааниси</cite></blockquote></div></section>
+
+<style>
+#rsvp{background:var(--milk)}
+form{max-width:560px;margin:32px auto 0;text-align:left;display:grid;gap:20px}
+form label,legend{font-weight:600}fieldset{border:0;margin:0;padding:0}
+input[type=text],select,textarea{display:block;width:100%;min-height:50px;margin-top:4px;padding:10px 14px;border:1px solid #a9767d;border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.r{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:500!important}.r input{width:20px;height:20px;accent-color:var(--wine)}
+.ch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+.ch label{display:flex;align-items:center;justify-content:center;text-align:center;min-height:92px;padding:12px;border:2px solid var(--wine);border-radius:12px;color:var(--wine);font-size:22px;line-height:1.2;cursor:pointer;position:relative}
+.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.ch label:has(:checked){background:var(--wine);color:var(--milk)}.ch label:has(:focus-visible){outline:3px solid var(--olive);outline-offset:3px}
+#msg{margin:0;min-height:1.5em;color:var(--wine);font-weight:600}.row{display:flex;flex-wrap:wrap;gap:12px}
+.ghost{background:none;color:var(--wine)}.ghost:hover{color:var(--milk)}
+@media(max-width:600px){body{font-size:19px}.row .btn{width:100%;padding-inline:14px;text-align:center}h2{font-size:46px}.bis{font-size:32px}}
+.sh1{background:var(--milk);color:var(--wine)}.sh1:hover{background:#f6d9cf}
+footer{background:var(--wine);color:var(--milk)}footer small{font-size:16px;opacity:.85}
+</style>
+<section class="band" id="rsvp"><div class="in"><h2>Тойго келесизби?</h2><p>Мүмкүн болсо, эртерээк жооп берип коюңузчу.</p>
+<form id="f" novalidate>
+<fieldset><legend>Жообуңузду тандаңыз</legend><div class="ch"><label><input type="radio" name="a" id="yes">Кудай буюрса, келем</label><label><input type="radio" name="a" id="no">Тилекке каршы, келе албайм</label></div></fieldset>
+<label for="nm">Аты-жөнүңүз<input type="text" id="nm" autocomplete="name"></label>
+<label for="n">Канча киши келесиздер<select id="n"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label for="w">Тилегиңиз же сурооңуз<textarea id="w" rows="3"></textarea></label>
+<div class="row"><a class="btn" id="wa" href="https://api.whatsapp.com/send" target="_blank" rel="noopener">WhatsApp аркылуу жооп берүү</a><button class="btn ghost" type="button" id="cp">Жоопту көчүрүү</button></div>
+<p id="msg" role="status"></p></form></div></section>
+<style>footer.band{padding-bottom:96px}
+#mu{position:fixed;z-index:15;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;border:1px solid #f0c3c3;background:var(--wine);display:flex;align-items:center;justify-content:center;gap:4px;padding:0;cursor:pointer;box-shadow:0 4px 16px #2c061066}
+#mu[hidden],#mu span{display:none}#mu.ask{width:auto;padding:0 18px;border-radius:26px;color:var(--milk);font:600 19px/1 Cormorant,Georgia,serif;background:var(--wine);animation:pulse 2.4s ease-out infinite}#mu.ask span{display:block;margin-left:6px}body:has(#mu.ask) #dn{opacity:0;pointer-events:none}#mu i{width:4px;height:20px;border-radius:2px;background:var(--milk);transform:scaleY(.25)}#mu.on i{animation:eq 1s ease-in-out infinite alternate}#mu.on i:nth-child(2){animation-delay:-.45s}#mu.on i:nth-child(3){animation-delay:-.8s}
+#ap{position:fixed;z-index:15;left:14px;bottom:14px;min-width:52px;height:52px;padding:0 15px;border-radius:26px;border:1px solid #f0c3c3;background:var(--wine);color:var(--milk);font:600 19px/1 Cormorant,Georgia,serif;display:flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;box-shadow:0 4px 16px #2c061066}
+#ap[hidden]{display:none}#ap svg{width:20px;height:20px;fill:currentColor}#ap .pl,#ap span{display:none}#ap.off .pl,#ap.off span{display:block}#ap.off .pa{display:none}
+#mu:not(.on):not(.ask){background:#8d5a66}@keyframes eq{to{transform:scaleY(1)}}
+</style>
+<button id="ap" type="button" aria-label="Токтотуу" hidden><svg class="pa" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2H8V18H4ZM12 2H16V18H12Z"/></svg><svg class="pl" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2L18 10L5 18Z"/></svg><span>Улантуу</span></button>
+<audio id="au" src="music.mp3" loop preload="auto"></audio><button id="mu" type="button" aria-label="Музыканы өчүрүү" hidden><i></i><i></i><i></i><span>Музыканы күйгүзүү</span></button>
+<footer class="band"><div class="in"><h2>Урматтоо менен, той ээлери</h2><small>Тойдун сааты жана так дареги кошумча айтылат.</small><p id="lm" role="status" style="min-height:1.5em;margin:14px auto 0;overflow-wrap:anywhere"></p><p class="row" style="margin:8px auto 0;justify-content:center;max-width:900px"><a class="btn sh1" id="share" target="_blank" rel="noopener" href="https://api.whatsapp.com/send">WhatsApp аркылуу жөнөтүү</a><a class="btn sh1" id="tg" target="_blank" rel="noopener" href="https://t.me/share/url">Telegram аркылуу жөнөтүү</a><button class="btn sh1" type="button" id="lk">Шилтемени көчүрүү</button><button class="btn" id="again" type="button" style="border-color:#e9b9bb">Катты кайра ачуу</button></p></div></footer>
+
+<script>
+// Поле цветов, конверт и рамка из лилий: WebGL2 без библиотек
+{
+const TAU=Math.PI*2,mix=(a,b,t)=>a+(b-a)*t,cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647,rr=(a,b)=>a+rnd()*(b-a);
+const nrm=v=>{const l=Math.hypot(...v)||1;return v.map(x=>x/l)},crs=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],sub=(a,b)=>a.map((x,i)=>x-b[i]);
+// --- матрицы (по столбцам)
+const mul=(a,b)=>{const r=new Float32Array(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++){let s=0;for(let k=0;k<4;k++)s+=a[k*4+j]*b[i*4+k];r[i*4+j]=s}return r};
+const tr=(x,y,z)=>[1,0,0,0,0,1,0,0,0,0,1,0,x,y,z,1],rx=a=>{const s=Math.sin(a),c=Math.cos(a);return[1,0,0,0,0,c,s,0,0,-s,c,0,0,0,0,1]},rz=a=>{const s=Math.sin(a),c=Math.cos(a);return[c,s,0,0,-s,c,0,0,0,0,1,0,0,0,0,1]},ry=a=>{const s=Math.sin(a),c=Math.cos(a);return[c,0,-s,0,0,1,0,0,s,0,c,0,0,0,0,1]};
+const persp=(f,asp,n,r)=>[f/asp,0,0,0,0,f,0,0,0,0,(r+n)/(n-r),-1,0,0,2*r*n/(n-r),0];
+const look=(e,c)=>{const z=nrm(sub(e,c)),x=nrm(crs([0,1,0],z)),y=crs(z,x),d=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];return[x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-d(x,e),-d(y,e),-d(z,e),1]};
+// --- модели: вершина = p3 n3 c3 (u,v,тип)
+const grid=(out,f,nu,nv,type,col)=>{const N=(u,v)=>{const p=f(u,v);return[...p,...nrm(crs(sub(f(u+.004,v),p),sub(f(u,v+.004),p))),...(col?col(u,v):[1,1,1]),u*2-1,v,type]};
+  const g=[];for(let i=0;i<=nu;i++){g[i]=[];for(let j=0;j<=nv;j++)g[i][j]=N(i/nu,j/nv)}
+  for(let i=0;i<nu;i++)for(let j=0;j<nv;j++)out.push(g[i][j],g[i+1][j],g[i+1][j+1],g[i][j],g[i+1][j+1],g[i][j+1])};
+const xf=(vs,m,s=1)=>vs.map(v=>{const R=(x,y,z,w)=>[0,1,2].map(i=>m[i]*x+m[4+i]*y+m[8+i]*z+m[12+i]*w);return[...R(v[0]*s,v[1]*s,v[2]*s,1),...R(v[3],v[4],v[5],0),...v.slice(6)]});
+const tube=(out,f,R,n,k,col)=>grid(out,(u,v)=>{const p=f(v),a=u*TAU,r=typeof R=='function'?R(v):R;return[p[0]+Math.cos(a)*r,p[1]+Math.sin(a)*r*.3,p[2]+Math.sin(a)*r]},k,n,0,col);
+// лилия: ось +z, лепестки отгибаются назад
+const curve=(()=>{const t=[];let r=.05,z=-.5;for(let i=0;i<=60;i++){const v=i/60,ph=.2+1.85*Math.pow(v,1.7);t.push([r,z,ph]);r+=Math.sin(ph)*1.3/60;z+=Math.cos(ph)*1.3/60}return v=>{v=cl(v)*60;const i=Math.min(59,v|0),k=v-i;return t[i].map((a,j)=>mix(a,t[i+1][j],k))}})();
+const lily=(nu,nv,fine)=>{const o=[];
+  for(let k=0;k<6;k++){const a=k*TAU/6,W=k%2?.33:.25,e=[Math.cos(a),Math.sin(a)],dz=k%2?.02:-.02;
+    grid(o,(u,v)=>{const x=u*2-1,[r,z,ph]=curve(v*(1-.0*x)),w=W*Math.pow(Math.sin(Math.PI*cl(.05+.95*Math.pow(cl(v),.82),0,.9999)),.85),b=w*(.34*x*x-.1*(1-Math.min(1,Math.abs(x)*5)))+.035*Math.sin(v*15+k*2+x*2)*x*x*v,q=x*w;
+      const R=r-Math.cos(ph)*b;return[e[0]*R-e[1]*q,e[1]*R+e[0]*q,z+Math.sin(ph)*b+dz]},nu,nv,1)}
+  for(let k=0;k<6;k++){const a=k*TAU/6+.5,c=Math.cos(a),s=Math.sin(a),P=v=>[c*(.03+.3*v*v),s*(.03+.3*v*v),-.45+.98*v-.12*v*v];
+    grid(o,(u,v)=>{const p=P(v),b=u*TAU;return[p[0]+Math.cos(b)*.013,p[1]+Math.sin(b)*.013,p[2]]},3,fine?7:3,0,()=>[.86,.9,.66]);
+    const T=P(1);grid(o,(u,v)=>{const y=v*2-1,b=u*TAU,r=.034*Math.sqrt(1-y*y*.96),h=y*.12;return[T[0]-s*h+Math.cos(b)*r*c,T[1]+c*h+Math.cos(b)*r*s,T[2]+Math.sin(b)*r]},fine?6:4,fine?5:2,0,()=>[.5,.2,.07])}
+  grid(o,(u,v)=>{const b=u*TAU,r=.02+.03*ss(.88,1,v);return[Math.cos(b)*r+.06*v*v,Math.sin(b)*r,-.45+1.12*v]},5,fine?8:4,0,(u,v)=>v>.9?[.62,.42,.5]:[.8,.87,.58]);return o};
+const G1=[.24,.35,.13],G2=[.47,.58,.27];
+const leaf=(o,a,y0,L,w,n=4)=>grid(o,(u,v)=>{const x=(u*2-1)*w*Math.sin(Math.PI*cl(v*.96+.04)),r=L*v*(.75+.1*v),y=y0+L*(v*.9-.75*v*v);return[Math.cos(a)*r-Math.sin(a)*x,y+Math.abs(u-.5)*w*.6,Math.sin(a)*r+Math.cos(a)*x]},2,n,0,(u,v)=>G1.map((c,i)=>mix(c,G2[i],v*.7+Math.abs(u-.5)*.6)));
+const stem=(o,h,b=0)=>grid(o,(u,v)=>{const a=u*TAU,r=mix(.017,.011,v);return[Math.cos(a)*r,v*h,Math.sin(a)*r+b*v*v]},4,3,0,(u,v)=>G1.map((c,i)=>mix(c*.7,G2[i],v)));
+const lilyPlant=()=>{const o=[];stem(o,.8,.04);leaf(o,.6,.12,.42,.05);leaf(o,2.7,.2,.4,.05);leaf(o,4.4,.3,.36,.045);leaf(o,5.6,.42,.26,.04);
+  const h=lily(4,8,false);return[...o,...xf(h,mul(tr(0,.86,.1),rx(-.5)),.23),...xf(h,mul(tr(.13,.7,.06),mul(ry(.9),rx(-.2))),.17)]};
+const tulipHead=(nu,nv,n)=>{const o=[];for(let k=0;k<n;k++){const a0=k*TAU/n,f=k%2?1:.9;grid(o,(u,v)=>{const x=u*2-1,sp=(TAU/n*(n>3?1.05:.62))*Math.sqrt(cl(1-Math.pow(v,3.2)*.97)),a=a0+x*sp,r=f*.36*Math.pow(Math.sin(Math.PI*(.06+.6*v)),.75)*(1+.06*x*x*v);return[Math.cos(a)*r,v*.78+.05*Math.sin(x*3)*v*(v-.4),Math.sin(a)*r]},nu,nv,2)}return o};
+const tulip=(nu,nv,n,lv)=>{const o=[];stem(o,.62);if(lv){leaf(o,.4,.02,.62,.07);leaf(o,3.4,.02,.55,.065)}return[...o,...xf(tulipHead(nu,nv,n),mul(tr(0,.6,0),rx(.12)),.3)]};
+const daisy=()=>{const o=[];stem(o,.42);const h=[];for(let k=0;k<13;k++){const a=k*TAU/13;grid(h,(u,v)=>{const x=(u*2-1)*.17*Math.sin(Math.PI*(.18+.72*v)),r=.18+.82*v;return[Math.cos(a)*r-Math.sin(a)*x,Math.sin(a)*r+Math.cos(a)*x,.05-.18*v*v]},1,2,0,(u,v)=>[1,.97-.06*(1-v),.93-.1*(1-v)])}
+  grid(h,(u,v)=>{const a=u*TAU,r=.26*Math.sin(v*1.57);return[Math.cos(a)*r,Math.sin(a)*r,.05+.14*Math.cos(v*1.57)]},7,2,0,()=>[.95,.68,.2]);return[...o,...xf(h,mul(tr(0,.42,0),rx(-.75)),.1)]};
+const grass=()=>{const o=[];for(let k=0;k<3;k++){const a=k*2.1,L=.3+.07*k;grid(o,(u,v)=>{const x=(u-.5)*.028*(1-v*.92);return[Math.cos(a)*(x+.0)+Math.cos(a+1.3)*v*v*.13+(k-1)*.04,v*L,Math.sin(a)*x+Math.sin(a+1.3)*v*v*.13]},1,2,0,(u,v)=>G1.map((c,i)=>mix(c*.55,G2[i],v)))}return o};
+// --- шейдеры
+const MV=`#version 300 es
+in vec3 p,n,c,q;in vec4 i0,i1,i2;uniform mat4 VP;uniform float t,T,mode;uniform vec3 eye;out vec3 vn,vc,vq,vt;out float vis,fog,ao;
+mat2 R(float a){float s=sin(a),c=cos(a);return mat2(c,s,-s,c);}
+void main(){float g=clamp(T-i1.w,0.,1.),e=1.-pow(1.-g,3.);vec3 v=p*i0.w,m=n;if(mode<.5)v*=e*(1.+.12*sin(g*3.14));
+float rl=i1.z,pt=i1.y,yw=i1.x;if(mode>.5){rl+=sin(t*.6+i1.w*7.)*.05;pt+=sin(t*.8+i1.w*5.)*.05;yw+=cos(t*.7+i1.w*9.)*.05;}
+v.xy=R(rl)*v.xy;m.xy=R(rl)*m.xy;v.yz=R(pt)*v.yz;m.yz=R(pt)*m.yz;v.xz=R(-yw)*v.xz;m.xz=R(-yw)*m.xz;
+vec3 w=v+i0.xyz;if(mode<.5){float h=max(v.y,0.);w.x+=(sin(t*1.25+i0.x*.9+i0.z*.6)+.4*sin(t*2.7+i0.x*3.))*i2.w*h*h;w.z+=cos(t*1.1+i0.x)*i2.w*.5*h*h;ao=smoothstep(-.02,.42,v.y);}else ao=1.;
+vis=mode<.5?1.:smoothstep(.72,1.,g);vn=m;vc=c;vq=q;vt=i2.rgb;float d=distance(w,eye);fog=mode<.5?1.-exp(-max(0.,d-5.)*.052):0.;gl_Position=VP*vec4(w,1.);}`;
+const MF=`#version 300 es
+precision highp float;in vec3 vn,vc,vq,vt;in float vis,fog,ao;uniform float mode;out vec4 O;
+float H(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5);}
+void main(){if(vis<1.&&H(floor(gl_FragCoord.xy/2.))>vis)discard;vec3 c=vc;float x=vq.x,v=vq.y,tl=0.;
+if(vq.z>1.5){float s=.5+.5*sin(x*26.+sin(v*7.)*1.5);c=mix(vt*.72,vt*1.12+.06,v*.75+.12*s);c=mix(c,vec3(1.,.84,.45),smoothstep(.2,0.,v)*.8);c=mix(c,vec3(1.,.93,.9),smoothstep(.72,1.,abs(x))*.35*v);tl=.35;}
+else if(vq.z>.5){vec3 W=vec3(1.,.975,.95);float ax=abs(x),bd=smoothstep(1.,.12,ax+.07*sin(v*34.+x*5.))*smoothstep(.02,.24,v)*smoothstep(1.02,.6,v);c=mix(W,vt,bd*.95);
+float vein=.5+.5*sin(x*38.*(1.-v*.3));c*=1.-.05*vein*bd;c=mix(c,vt*vec3(.72,.5,.6),smoothstep(.075,0.,ax)*smoothstep(0.,.2,v)*smoothstep(.95,.5,v)*.55);c=mix(c,vec3(.72,.82,.46),smoothstep(.17,.03,v)*.85);
+vec2 g=vec2(x*5.5,v*19.),id=floor(g),f=fract(g)-.5+(vec2(H(id),H(id+7.))-.5)*.5;float sp=smoothstep(.27,.15,length(f*vec2(1.,.8)))*step(.42,H(id+3.))*smoothstep(.14,.24,v)*smoothstep(.68,.42,v)*smoothstep(.92,.6,ax);c=mix(c,vt*vec3(.5,.22,.3),sp*.8);tl=.3;}
+vec3 N=normalize(gl_FrontFacing?vn:-vn);vec3 L=mode<.5?normalize(vec3(-.55,.6,.45)):normalize(vec3(-.5,.7,.75));float d=dot(N,L),l=.5+.5*d;vec3 sh=mode<.5?vec3(.52,.4,.5):vec3(.5,.28,.36);
+vec3 k=mix(sh,vec3(1.1,1.03,.96),l*l*.65+l*.42);k+=tl*vec3(.42,.22,.18)*max(0.,-d);if(mode>.5)k+=pow(max(0.,dot(N,normalize(L+vec3(0,0,1)))),24.)*.16;
+c*=k*mix(.42,1.,ao);c=mix(c,vec3(.97,.80,.74),fog);O=vec4(c,1.);}`;
+const SV=`#version 300 es
+in vec2 p;out vec2 u;void main(){u=p;gl_Position=vec4(p,.9999,1.);}`;
+const SF=`#version 300 es
+precision highp float;in vec2 u;uniform vec3 F,X,Y;uniform vec2 k;uniform float t;out vec4 O;
+float H(float p){return fract(sin(p*91.17)*4371.3);}float N(float x){float i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(H(i),H(i+1.),f);}
+float rg(float x){return (1.-abs(N(x)*2.-1.))*.55+(1.-abs(N(x*2.3+7.)*2.-1.))*.26+N(x*5.1)*.12+N(x*13.)*.05+N(x*29.)*.02;}
+void main(){vec3 d=normalize(F+X*u.x*k.x+Y*u.y*k.y);float e=d.y/length(d.xz),a=atan(d.x,-d.z);
+vec3 c=mix(vec3(1.,.87,.77),vec3(.93,.68,.68),smoothstep(.0,.34,e));c=mix(c,vec3(.80,.58,.66),smoothstep(.3,.8,e));
+float s=length(vec2(a+.52,(e-.2)));c=mix(c,vec3(1.,.91,.80),.75*exp(-s*s*20.));c=mix(c,vec3(1.,.965,.89),smoothstep(.052,.042,s));
+float cy=e*14.+N(a*5.+t*.02)*1.6;c=mix(c,vec3(1.,.9,.86),smoothstep(.55,1.,N(cy)*N(a*4.+floor(cy)*3.+t*.03)*1.7)*.35*smoothstep(.1,.2,e));
+float m1=.045+.17*rg(a*3.1+2.3);if(e<m1){float q=e/m1,wa=a+.05*N(e*46.+a*11.)+.02*N(e*110.-a*23.),dg=.5*N(wa*19.+e*52.)+.34*N(wa*47.-e*38.+9.)+.16*N(wa*96.+e*150.),sn=smoothstep(.40,.60,q+.42*(dg-.5)),lt=smoothstep(.38,.62,dg);vec3 r=mix(vec3(.62,.46,.58),vec3(.76,.57,.63),lt);c=mix(r,mix(vec3(.86,.76,.84),vec3(1.,.95,.92),lt),sn);c=mix(vec3(.97,.80,.74),c,smoothstep(-.02,.1,e)*.86);}
+float m2=.012+.05*rg(a*5.3+9.);if(e<m2)c=mix(vec3(.93,.75,.70),vec3(.60,.56,.50),smoothstep(-.01,.05,e)*.75);
+if(e<0.){vec3 g=mix(vec3(.20,.27,.12),vec3(.97,.80,.74),1.-exp(-max(0.,1.6/max(-e,.001)-5.)*.052));c=mix(c,g,smoothstep(0.,-.004,e));}O=vec4(c,1.);}`;
+const QV=`#version 300 es
+in vec2 p;uniform mat4 M;uniform vec4 b;out vec2 u;void main(){u=vec2(p.x,1.-p.y);gl_Position=M*vec4(mix(b.xy,b.zw,p),0.,1.);}`;
+const QF=`#version 300 es
+precision highp float;in vec2 u;uniform sampler2D s;uniform float a,sh;out vec4 O;void main(){vec4 c=texture(s,u);O=c*a;O.rgb*=sh;if(O.a<.01)discard;}`;
+const PV=`#version 300 es
+in vec3 p,c;in float o;uniform mat4 M;uniform float g,t,px,md;out vec3 vc;out float A;float H(float x){return fract(sin(x*12.9898)*43758.5);}
+void main(){float h=H(p.x*7.1+p.y*3.3+o*5.),h2=H(h*91.),h3=H(h2*57.),k=clamp((g-o)/.75,0.,1.),e=1.-pow(1.-k,3.);vec3 q;
+if(md>1.5){q=vec3(p.x+sin(t*.4+h*30.)*.5,p.y+fract(h2+t*.03*(1.+h))*2.6,p.z+cos(t*.3+h*20.)*.5);A=.75*sin(3.14*fract(h2+t*.03*(1.+h)));}
+else{vec3 s=md<.5?vec3((h-.5)*9.,h2*3.-1.,(h3-.5)*5.):p+vec3(cos(h*6.28+k*3.)*(.7+h2),sin(h*6.28+k*3.)*(.7+h2),(h3-.3)*2.6);q=mix(s,p,e);q.xy+=vec2(sin(e*9.+h*6.),cos(e*8.+h*6.))*.22*(1.-e);A=smoothstep(0.,.25,k)*(md>.5?1.-smoothstep(.97,1.25,g-o-.1):1.);}
+vc=c;gl_Position=M*vec4(q,1.);gl_PointSize=max(1.,px*(md>1.5?1.2+h3*1.6:mix(1.3,1.,e))/gl_Position.w);}`;
+const PF=`#version 300 es
+precision highp float;in vec3 vc;in float A;uniform float md;out vec4 O;void main(){vec2 d=gl_PointCoord-.5;float r=dot(d,d);if(A<.02||(md>.5&&r>.25))discard;float a=md>1.5?A*smoothstep(.25,.02,r):A;O=vec4(vc*a,a);}`;
+const kit=(cv,alpha)=>{const gl=cv.getContext('webgl2',{alpha,antialias:true});if(!gl)return null;
+  const prog=(v,f)=>{const g=gl.createProgram();for(const[T,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const h=gl.createShader(T);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));gl.attachShader(g,h)}gl.linkProgram(g);if(!gl.getProgramParameter(g,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(g));
+    const u={},n=gl.getProgramParameter(g,gl.ACTIVE_UNIFORMS);for(let i=0;i<n;i++){const q=gl.getActiveUniform(g,i).name;u[q]=gl.getUniformLocation(g,q)}return{g,u}};
+  const vao=(p,bufs)=>{const a=gl.createVertexArray();gl.bindVertexArray(a);for(const[data,stride,div,list]of bufs){gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);let o=0;for(const[n,z]of list){const l=gl.getAttribLocation(p.g,n);if(l>=0){gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,z,gl.FLOAT,false,stride*4,o*4);gl.vertexAttribDivisor(l,div)}o+=z}}return a};
+  const tex=()=>{const t=gl.createTexture();return{t,set(c){gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)}}};
+  const K={gl,mesh:prog(MV,MF),quad:prog(QV,QF),pts:prog(PV,PF),prog,vao,tex};
+  K.q=1;let ts=0,nn=0;K.pace=ms=>{if(ms>400){ts+=400;nn++}else{ts+=ms;nn++}if(nn<8)return false;const a=ts/nn;ts=nn=0;if(a>38){if(K.q<.42)return true;K.q=Math.max(.4,K.q*(a>90?.55:.75))}return false};
+  K.model=(vs,inst)=>({v:vao(K.mesh,[[new Float32Array(vs.flat()),12,0,[['p',3],['n',3],['c',3],['q',3]]],[new Float32Array(inst.flat()),12,1,[['i0',4],['i1',4],['i2',4]]]]),n:vs.length,k:inst.length});
+  K.points=a=>({v:vao(K.pts,[[new Float32Array(a),7,0,[['p',3],['c',3],['o',1]]]]),n:a.length/7});
+  K.qv=vao(K.quad,[[new Float32Array([0,0,1,0,0,1,1,1]),2,0,[['p',2]]]]);
+  K.drawQuad=(M,t,b,a=1,sh=1)=>{const q=K.quad;gl.useProgram(q.g);gl.bindVertexArray(K.qv);gl.uniformMatrix4fv(q.u.M,false,M);gl.uniform4f(q.u.b,...b);gl.uniform1f(q.u.a,a);gl.uniform1f(q.u.sh,sh);gl.bindTexture(gl.TEXTURE_2D,t.t);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)};
+  K.drawPts=(o,M,g,t,px,md)=>{const q=K.pts;gl.useProgram(q.g);gl.bindVertexArray(o.v);gl.uniformMatrix4fv(q.u.M,false,M);gl.uniform1f(q.u.g,g);gl.uniform1f(q.u.t,t);gl.uniform1f(q.u.px,px);gl.uniform1f(q.u.md,md);gl.drawArrays(gl.POINTS,0,o.n)};
+  K.drawMesh=(list,VP,t,T,mode,eye)=>{const q=K.mesh;gl.useProgram(q.g);gl.uniformMatrix4fv(q.u.VP,false,VP);gl.uniform1f(q.u.t,t);gl.uniform1f(q.u.T,T);gl.uniform1f(q.u.mode,mode);gl.uniform3f(q.u.eye,...eye);for(const m of list){gl.bindVertexArray(m.v);gl.drawArraysInstanced(gl.TRIANGLES,0,m.n,m.k)}};
+  K.size=()=>{const d=Math.min(devicePixelRatio||1,2)*K.q,w=Math.round(cv.clientWidth*d),h=Math.round(cv.clientHeight*d);if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h}gl.viewport(0,0,w,h);return[w,h]};
+  gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);return K};
+const cnv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+const fonts=Promise.race([Promise.all([document.fonts.load('400 54px "Great Vibes"','Азимбек'),document.fonts.load('600 20px Cormorant','Той үө')]),new Promise(r=>setTimeout(r,2500))]).catch(()=>{});
+const PINK=[[.80,.16,.36],[.88,.36,.50],[.72,.10,.28],[.93,.52,.58]],PALE=[[1,.90,.86],[.99,.86,.84]];
+
+// ================= ПОЛЕ =================
+const hero=document.getElementById('hero'),fc=document.getElementById('fld');let K=null;
+try{K=kit(fc,false)}catch(e){console.error(e)}
+if(!K)fc.remove();else{
+hero.classList.add('fld');const gl=K.gl,sky=K.prog(SV,SF),skyV=K.vao(sky,[[new Float32Array([-1,-1,3,-1,-1,3]),2,0,[['p',2]]]]);
+// расстановка: у конверта цветы ниже, чтобы его не закрыть
+const ins=(n,z0,z1,s0,s1,tints,sway,yaw)=>{const a=[];while(a.length<n){const z=rr(z0,z1),W=2.2+(6-z)*.75,x=rr(-W,W);let s=rr(s0,s1);if(Math.abs(x)<1.2&&z>-.35){if(z<.12)continue;s*=.62}
+  const c=tints[rnd()*tints.length|0];a.push([x,0,z,s,rr(-yaw,yaw),rr(-.06,.06),rr(-.08,.08),.15+Math.hypot(x,z)*.055+rnd()*.35,...c.map(v=>v*rr(.92,1.06)),sway])}return a};
+const TU=[[.66,.07,.20],[.80,.18,.34],[.92,.48,.52],[.97,.78,.72],[.50,.04,.16]],WH=[[1,1,1]];
+const base=[-1.12,-.86,-.6,-.3,.02,.36,.66,.93,1.16].map((x,i)=>[x+rr(-.05,.05),0,rr(.2,.62),(Math.abs(x)>.8?.86:.62)*rr(.94,1.08),rr(-.5,.5),0,0,.5+rnd()*.5,...(i%3==1?PALE[i%2]:PINK[i%4]),.08]);
+const field=[K.model(lilyPlant(),ins(74,-3.2,3.3,.85,1.2,[...PINK,...PALE,...PALE],.1,.7).concat(base)),K.model(tulip(3,5,6,true),ins(190,-5,3.6,.8,1.15,TU,.12,3).concat(ins(110,.3,3.9,.75,1.05,TU,.12,3))),K.model(daisy(),ins(260,-4.5,4,.8,1.3,WH,.14,.5)),
+ K.model(tulip(2,2,3,false),ins(1500,-30,-3.5,.9,1.35,[...TU,...PALE],.1,3)),K.model(grass(),ins(3600,-9,4.2,.9,1.7,WH,.3,3))];
+// текстуры конверта, координаты как в SVG-версии
+const S=2.4,horn='M22 36V18C22 5 7 5 7 15C7 22 15 22 14 16M22 36V18C22 5 37 5 37 15C37 22 29 22 30 16',FLAP='M50 270L280 443Q300 457 320 443L550 270Z';
+const layer=(x,y,w,h,f)=>{const c=cnv(w*S,h*S),g=c.getContext('2d');g.scale(S,S);g.translate(-x,-y);f(g);return c};
+const lin=(g,x0,y0,x1,y1,...s)=>{const l=g.createLinearGradient(x0,y0,x1,y1);s.forEach((c,i)=>l.addColorStop(i/(s.length-1),c));return l},P=d=>new Path2D(d);
+const paintBack=g=>{g.fillStyle='#360814';g.beginPath();g.roundRect(50,270,500,330,8);g.fill()};
+const paintFront=g=>{g.fillStyle=lin(g,50,270,250,600,'#87203c','#5e1226');g.fill(P('M50 270L300 385L550 270V592Q550 600 542 600H58Q50 600 50 592Z'));g.fillStyle=lin(g,0,390,0,600,'#7a1c36','#641529');g.strokeStyle='#9c3853';g.lineWidth=2;g.fill(P('M53 598L278 404Q300 388 322 404L547 598Z'));g.stroke(P('M53 598L278 404Q300 388 322 404L547 598'))};
+const paintFlap=g=>{g.fillStyle=lin(g,0,270,0,455,'#94284a','#711832');g.strokeStyle='#ad4763';g.lineWidth=2;g.fill(P(FLAP));g.stroke(P(FLAP));g.strokeStyle='#f0c3c3';g.lineWidth=3;g.lineCap='round';g.setLineDash([.1,9]);g.stroke(P('M84 282L286 432Q300 442 314 432L516 282'));g.setLineDash([])};
+const paintLin=g=>{g.save();g.clip(P(FLAP));g.fillStyle='#4f5a30';g.fillRect(40,260,520,210);g.strokeStyle='#c9c794';g.lineWidth=2.2;g.lineCap='round';for(let x=36;x<560;x+=44)for(let y=264;y<460;y+=40){g.save();g.translate(x+22,y+20);g.scale(1,-1);g.translate(-22,-20);g.stroke(P(horn));g.restore()}g.restore();g.strokeStyle='#7d1c35';g.lineWidth=7;g.lineJoin='round';g.stroke(P(FLAP))};
+const WAX='M300 392c14-3 24 4 33 11 12 7 16 19 16 32 2 13-2 25-12 34-9 11-22 16-36 15-14 2-27-3-36-14-11-9-14-21-13-35-1-13 5-24 15-31 9-9 19-14 33-12z';
+const paintSeal=g=>{g.save();g.shadowColor='rgba(44,6,16,.5)';g.shadowBlur=14;g.shadowOffsetY=8;const r=g.createRadialGradient(284,420,4,300,438,54);r.addColorStop(0,'#fffdf8');r.addColorStop(.7,'#ecdcd0');r.addColorStop(1,'#c9b1a5');g.fillStyle=r;g.fill(P(WAX));g.restore();g.strokeStyle='#bfa598';g.lineWidth=2;g.beginPath();g.arc(300,438,35,0,7);g.stroke();g.fillStyle='#7d1c35';g.textAlign='center';g.font='400 25px "Great Vibes",cursive';g.fillText('А&А',300,447)};
+const paintCard=g=>{g.fillStyle='#fffaf6';g.beginPath();g.roundRect(130,275,340,320,4);g.fill();g.strokeStyle='#7d1c35';g.lineWidth=1;g.strokeRect(141,286,318,298);g.fillStyle='#33101a';g.textAlign='center';
+  for(const[s,y,z,f]of[['Той ээлери',318,20],['Курбанов Имарали',362,38,1],['менен',392,25,1],['Курбанова Гулчийра',430,38,1],['сиздерди үйлөнүү тоюна чакырышат',464,19],['06.01.2027',502,30]]){g.font=f?`400 ${z}px "Great Vibes",cursive`:`600 ${z}px Cormorant,Georgia,serif`;g.fillText(s,300,y)}};
+const half=(g,d)=>{g.clip(P(d));paintSeal(g)};
+const X={};for(const k of['back','front','flap','lin','card','sa','sb'])X[k]=K.tex();
+let env=null;const paint=()=>{X.back.set(layer(50,270,500,330,paintBack));X.front.set(layer(50,270,500,330,paintFront));X.flap.set(layer(45,265,510,195,paintFlap));X.lin.set(layer(45,265,510,195,paintLin));X.card.set(layer(130,275,340,320,paintCard));
+  X.sa.set(layer(235,375,130,130,g=>half(g,'M200 340H304L292 400L308 430L291 458L303 540H200Z')));X.sb.set(layer(235,375,130,130,g=>half(g,'M400 340H304L292 400L308 430L291 458L303 540H400Z')));
+  // «пиксели» закрытого конверта
+  const c=cnv(230,152),g=c.getContext('2d');g.scale(.46,.46);g.translate(-50,-270);for(const f of[paintBack,paintFront,paintFlap,paintSeal])f(g);const d=g.getImageData(0,0,230,152).data,a=[];
+  for(let y=0;y<152;y++)for(let x=0;x<230;x++){const i=(y*230+x)*4;if(d[i+3]>120)a.push((x+.5)/115-1,.66-(y+.5)/115,0,d[i]/255,d[i+1]/255,d[i+2]/255,rnd()*.5+Math.hypot(x-115,y-76)/115*.5)}
+  env=K.points(a)};
+paint();fonts.then(()=>{paint();if(!run)frame()});
+const dust=[];for(let i=0;i<170;i++)dust.push(rr(-4,4),rr(0,1),rr(-3,3),...(rnd()<.5?[1,.93,.75]:[1,.8,.8]),0);const pollen=K.points(dust);
+let T=still?20:0,last=0,run=false,op=-1,cb=null,VPE=null,wh=[1,1];
+const Q=(x0,y0,x1,y1)=>[(x0-300)/250,(435-y1)/250,(x1-300)/250,(435-y0)/250];
+const frame=()=>{const[w,h]=wh=K.size();if(!w)return;const asp=w/h,io=1-Math.pow(1-cl(T/4.2),3),o=op<0?0:op,zo=ss(0,2.6,o),D=Math.max(4.9,2.85/asp);
+  const eye=[mix(-2.4,0,io)+Math.sin(T*.25)*.07,mix(2.7,1.62,io)+.22*zo,mix(D+4.5,D,io)-D*.14*zo],tg=[Math.sin(T*.2)*.03,mix(1.0,.98,io)+.44*zo,0],f=2.2;
+  const V=look(eye,tg),PM=persp(f,asp,.2,60),VP=mul(PM,V);gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);
+  K.drawMesh(field,VP,T,still?9:T*.95,0,eye);
+  gl.useProgram(sky.g);gl.depthFunc(gl.LEQUAL);gl.bindVertexArray(skyV);gl.uniform3f(sky.u.X,V[0],V[4],V[8]);gl.uniform3f(sky.u.Y,V[1],V[5],V[9]);gl.uniform3f(sky.u.F,-V[2],-V[6],-V[10]);gl.uniform2f(sky.u.k,asp/f,1/f);gl.uniform1f(sky.u.t,T);gl.drawArrays(gl.TRIANGLES,0,3);
+  gl.enable(gl.BLEND);gl.depthMask(false);
+  const E=mul(VP,mul(tr(0,.93,0),rx(-.07)));VPE=E;const g=Math.max(o>0?9:0,(T-1.3)/1.7),solid=ss(1.8,1.9,g);
+  if(g>0&&solid<1&&env)K.drawPts(env,E,g,T,h*f/2*.0098,0);
+  if(solid>0){const th=Math.PI*ss(.4,1.35,o),rise=.82*(1-Math.pow(1-cl((o-1.25)/1.3),3)),F=mul(E,mul(tr(0,.66,0),mul(rx(-th),tr(0,-.66,0)))),fl=Q(45,265,555,460);
+    K.drawQuad(E,X.back,Q(50,270,550,600),solid);if(th>1.57)K.drawQuad(F,X.lin,fl,solid,.7+.3*-Math.cos(th));K.drawQuad(mul(E,tr(0,rise,0)),X.card,Q(130,275,470,595),o>0?1:0);K.drawQuad(E,X.front,Q(50,270,550,600),solid);if(th<=1.57)K.drawQuad(F,X.flap,fl,solid,1-.3*Math.sin(th));
+    const s=ss(0,.75,o),a=solid*(1-ss(.45,.8,o)),b=Q(235,375,365,505);for(const[k,q]of[['sa',-1],['sb',1]])K.drawQuad(mul(E,mul(tr(q*.24*s,-.012-.5*s*s,.1*s),rz(-q*.7*s))),X[k],b,a)}
+  K.drawPts(pollen,VP,9,T,h*f/2*.02,2)};
+const step=n=>{if(!run)return;const e=Math.min(.25,(n-last)/1000||0);K.pace(n-last);last=n;T+=e;if(op>=0)op+=e;frame();if(op>4&&cb){const f=cb;cb=null;f()}if(run)requestAnimationFrame(step)};
+const start=()=>{if(run||still)return;run=true;last=performance.now();requestAnimationFrame(step)};
+if(still)requestAnimationFrame(frame);else start();
+addEventListener('resize',()=>{if(!run&&!hero.hidden)frame()});document.addEventListener('visibilitychange',()=>{if(document.hidden)run=false;else if(!hero.hidden)start()});
+fc.addEventListener('webglcontextlost',()=>{run=false;hero.classList.remove('fld');window.FIELD=null});
+window.FIELD={open(f){if(still)return f();T=Math.max(T,4.6);op=0;cb=f;start()},stop(){run=false},reset(){T=0;op=-1;start()},
+  rect(){const pr=(x,y)=>{const M=VPE,w=M[3]*x+M[7]*y+M[15];return[((M[0]*x+M[4]*y+M[12])/w*.5+.5)*fc.clientWidth,(.5-(M[1]*x+M[5]*y+M[13])/w*.5)*fc.clientHeight]};const a=pr(-.68,.64+.82),b=pr(.68,-.64+.82),r=fc.getBoundingClientRect();return{left:r.left+a[0],top:r.top+a[1],width:b[0]-a[0],height:b[1]-a[1]}}};
+}
+
+// ================= РАМКА ИЗ ЛИЛИЙ =================
+const lc=document.getElementById('lil');let J=null;
+const buildFrame=()=>{if(J)return;try{J=kit(lc,true)}catch(e){console.error(e)}if(!J){document.getElementById('cp2').hidden=false;lc.remove();return}
+const gl=J.gl;seed=29;let A=0,scene=null;
+const col=(u,v,t)=>{const ax=Math.abs(u),b=ss(1,.12,ax)*ss(.02,.24,v)*ss(1.02,.6,v)*.95;let c=[1,.97,.95].map((w,i)=>mix(w,t[i],b));if(rnd()<.1&&v>.2&&v<.55)c=t.map((x,i)=>x*[.5,.25,.35][i]);const l=rr(.72,1.02);return c.map(x=>x*l)};
+const make=asp=>{seed=29;const H=2,W=H*asp,hw=W/2,hh=1,mob=asp<.8,sc=mob?hw*.36:.27,heads=[],small=[],leaves=[],buds=[];
+  // точки по периметру: гуще в углах, внизу и сверху
+  const per=2*(W+H),n=Math.round(per/(sc*1.02)),ix=hw-sc*.52,iy=hh-sc*.55,at=s=>{s=((s%1)+1)%1*per;if(s<W)return[mix(-ix,ix,s/W),iy];s-=W;if(s<H)return[ix,mix(iy,-iy,s/H)];s-=H;if(s<W)return[mix(ix,-ix,s/W),-iy];s-=W;return[-ix,mix(-iy,iy,s/H)]};
+  for(let i=0;i<n;i++){const[x,y]=at((i+rr(-.12,.12))/n),d=.1+1.5*Math.abs(((i/n+.5)%1)*2-1)*.9+rnd()*.15,big=i%3!=1,s=sc*(big?rr(.60,.70):rr(.44,.52)),t=(i%4==2?PALE:PINK)[rnd()*2|0],o=[-x*.25,-y*.2];
+    (big?heads:small).push([x+rr(-.02,.02),y+rr(-.02,.02),big?.05:-.06,s,cl(x/hw*-.35+rr(-.25,.25),-.6,.6),cl(y*.32+rr(-.25,.25),-.6,.6),rnd()*TAU,d,...t,0]);
+    for(let k=0;k<3;k++){const a=rr(0,TAU);leaves.push([x,y,-.16-rnd()*.1,sc*rr(1.05,1.5),rr(-.3,.3),rr(-.3,.3),a,d+.25,1,1,1,0])}
+    if(i%2){const a=Math.atan2(-y*.6,-x)+rr(-.7,.7);buds.push([x+Math.cos(a)*sc*.75,y+Math.sin(a)*sc*.75,-.05,sc*rr(.42,.6),0,0,a-1.57+rr(-.4,.4),d+.35,...PINK[rnd()*4|0],0])}}
+  const L=lily(9,18,true),lf=[],bd=[];grid(lf,(u,v)=>{const x=(u*2-1)*.13*Math.sin(Math.PI*cl(v*.97+.03));return[x+.12*v*v,v,.12*Math.sin(v*2.6)+Math.abs(u*2-1)*.04]},4,10,0,(u,v)=>{const m=Math.abs(u-.5)<.07?.12:0;return G1.map((c,i)=>mix(c*.9,G2[i],v*.6+Math.abs(u-.5)*.5)+m*.5)});
+  grid(bd,(u,v)=>{const a=u*TAU,r=.15*Math.pow(Math.sin(Math.PI*cl(.04+.95*v)),.8)*(1+.12*Math.cos(a*3));return[Math.cos(a)*r,v*.95-.2,Math.sin(a)*r]},12,10,0,(u,v)=>{const p=[.93,.62,.66],g=[.62,.72,.40];return p.map((c,i)=>mix(g[i],c,ss(.05,.7,v)))});
+  grid(bd,(u,v)=>{const a=u*TAU;return[Math.cos(a)*.022,-.2-v*.45,Math.sin(a)*.022]},5,2,0,()=>G2);
+  // точки берём с поверхности готовых цветов
+  const pt=[],rot=(p,a,i,j)=>{const s=Math.sin(a),c=Math.cos(a);[p[i],p[j]]=[c*p[i]-s*p[j],s*p[i]+c*p[j]]};
+  const sample=(vs,list,m)=>{for(const I of list)for(let k=0;k<m;k++){const q=(rnd()*vs.length/3|0)*3;let a=rnd(),b=rnd();if(a+b>1){a=1-a;b=1-b}const z=[0,1,2,6,7,8,9,10,11].map(i=>vs[q][i]+(vs[q+1][i]-vs[q][i])*a+(vs[q+2][i]-vs[q][i])*b),p=[z[0]*I[3],z[1]*I[3],z[2]*I[3]];rot(p,I[6],0,1);rot(p,I[5],1,2);rot(p,-I[4],0,2);pt.push(p[0]+I[0],p[1]+I[1],p[2]+I[2],...(z[8]>.5?col(z[6],z[7],I.slice(8,11)):[z[3],z[4],z[5]]),I[7]+rnd()*.08)}};
+  sample(L,heads,2600);sample(L,small,1500);sample(lf,leaves,260);sample(bd,buds,260);
+  // имена
+  const cw=1200,tw=W-sc*(mob?2.55:2.6),th=H-sc*2.5,ch=Math.round(cw*th/tw),c=cnv(cw,ch),g=c.getContext('2d'),u=Math.min(cw/590,ch/660),cx=cw/2,cy=ch/2;g.textAlign='center';
+  const put=(s,y,z,f,k)=>{g.font=(f?'400 ':'600 ')+z*u+'px '+(f?'"Great Vibes",cursive':'Cormorant,Georgia,serif');const m=g.measureText(s).width,q=Math.min(1,cw*.97/m);g.save();g.translate(cx,cy+y*u);g.scale(q,q);g.fillStyle=k;g.fillText(s,0,0);g.restore()};
+  put('Азимбек',-105,205,1,'#fff1e6');put('менен',-22,82,1,'#f0b9b4');put('Акылай',128,205,1,'#fff1e6');put('Эки жүрөк, бир түтүн',235,54,0,'#f6d3c8');put('06.01.2027',298,46,0,'#f0b9b4');
+  const tx=J.tex();tx.set(c);const D=g.getImageData(0,0,cw,ch).data,sp=4;for(let y=0;y<ch;y+=sp)for(let x=0;x<cw;x+=sp){const i=(y*cw+x)*4;if(D[i+3]>110)pt.push((x/cw-.5)*tw,(.5-y/ch)*th,.02,D[i]/255,D[i+1]/255,D[i+2]/255,1.5+x/cw*1.1+rnd()*.15)}
+  return{m:[J.model(lf,leaves),J.model(bd,buds),J.model(L,heads),J.model(L,small)],p:J.points(pt),tx,box:[-tw/2,-th/2,tw/2,th/2],asp}};
+let fin=false,T=0,last=0,run=false,px=0,py=0,qx=0,qy=0;
+const frame=()=>{const[w,h]=J.size();if(!w)return;const asp=w/h;if(!scene||Math.abs(asp-A)>.04){A=asp;scene=make(asp)}
+  qx+=(px-qx)*.06;qy+=(py-qy)*.06;const f=3.2,D=3.28,ey=[Math.sin(T*.35)*.16+qx*.5,Math.cos(T*.28)*.1+qy*.3,D],VP=mul(persp(f,asp,.2,20),look(ey,[0,0,0])),g=still?20:T*.8;
+  gl.clearColor(0,0,0,0);gl.depthMask(true);gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);J.drawMesh(scene.m,VP,T,g,1,ey);
+  gl.enable(gl.BLEND);gl.depthMask(false);const a=ss(2.75,3.5,g);if(a>0){gl.disable(gl.DEPTH_TEST);J.drawQuad(VP,scene.tx,scene.box,a);gl.enable(gl.DEPTH_TEST)}if(g<5)J.drawPts(scene.p,VP,g,T,h*f/2*.0082,1)};
+const step=n=>{if(!run)return;const slow=J.pace(n-last);T+=Math.min(.25,(n-last)/1000||0);last=n;frame();if(slow&&T*.8>5.2){J.q=1;frame();run=false;fin=true;return}requestAnimationFrame(step)};
+fonts.then(()=>{const io=new IntersectionObserver(l=>{const v=l[l.length-1].isIntersecting;if(still)return v&&frame();if(v&&!run&&!fin){run=true;last=performance.now();requestAnimationFrame(step)}else if(!v)run=false},{threshold:.2});io.observe(lc)});
+lc.onpointermove=e=>{const r=lc.getBoundingClientRect();px=(e.clientX-r.left)/r.width-.5;py=.5-(e.clientY-r.top)/r.height};lc.onpointerleave=()=>{px=py=0};
+lc.addEventListener('webglcontextlost',()=>{run=false;document.getElementById('cp2').hidden=false;lc.hidden=true});
+};
+new IntersectionObserver((l,o)=>{if(l.some(e=>e.isIntersecting)){o.disconnect();buildFrame()}},{rootMargin:'500px'}).observe(lc);
+}
+</script>
+<script>
+{
+// ===== НАСТРОЙКИ =====
+const DATE = new Date('2027-01-06T00:00:00+06:00'); // дата и время свадьбы
+const PHONE = ''; // номер WhatsApp для ответов, только цифры: 996XXXXXXXXX. Пусто: гость сам выберет чат
+// =====================
+const $=i=>document.getElementById(i), hero=$('hero');
+const PET='M0 0C-.62-.25-.56-1 0-1C.56-1 .62-.25 0 0Z';
+const flower=(x,y,r,c,d)=>{let s='';
+  [[9,1],[8,.78],[7,.55],[5,.34]].forEach(([n,k],j)=>{for(let i=0;i<n;i++)s+=`<path d="${PET}" transform="rotate(${i*360/n+j*19}) scale(${r*k})" fill="${c[(j+i%2)%c.length]}" stroke="${c[c.length-1]}" stroke-width=".018"/>`});
+  for(let i=0;i<9;i++)s+=`<circle cx="${Math.cos(i*.7)*r*.1}" cy="${Math.sin(i*.7)*r*.1}" r="${r*.035}" fill="#e7c46a"/>`;
+  return wrap(x,y,d,s)};
+const wrap=(x,y,d,s)=>`<g transform="translate(${x} ${y})"><g class="fl" style="transition-delay:${d}s">${s}</g></g>`;
+const twig=(x,y,a,L,c,d)=>{let s=`<path d="M0 0Q${L*.12} ${-L*.5} 0 ${-L}" fill="none" stroke="#3c4524" stroke-width="2.5"/>`;
+  for(let i=1;i<9;i++){const t=i/9,px=2*t*(1-t)*L*.12,z=L*.13*(1.25-t*.6);
+    for(const q of[-1,1])s+=`<path d="${PET}" transform="translate(${px} ${-t*L}) rotate(${q*(62-t*25)}) scale(${z*.95} ${z*1.5})" fill="${c[(i+(q>0))%2]}"/>`}
+  return wrap(x,y,d,`<g transform="rotate(${a})">${s}</g>`)};
+const G=['#66733c','#4f5a30'],S=['#a3ad7c','#8a9663'];
+const pink=['#e8aeb0','#f3c9c8','#dc9297','#c4747c'],cream=['#fff6ec','#fbe6d8','#f5d5c8','#dfb3a6'],red=['#a92c47','#8f1f3a','#bd4259','#6b1229'];
+$('flowers').innerHTML=
+ twig(500,430,18,190,G,1.7)+twig(520,440,52,120,S,1.8)+twig(480,470,-22,150,S,1.8)+twig(505,470,150,130,G,1.9)+twig(530,460,112,85,S,1.9)+
+ twig(95,560,-28,170,S,1.9)+twig(80,560,-68,95,G,2)+twig(110,570,30,120,G,2)+
+ flower(526,392,40,cream,2.1)+flower(462,440,46,red,2.2)+flower(516,466,54,pink,2.3)+flower(462,512,30,cream,2.4)+
+ flower(66,520,34,red,2.3)+flower(108,562,46,cream,2.4)+flower(58,582,28,pink,2.5);
+$('rod').innerHTML=Array.from({length:60},(_,i)=>`<path d="M0-166V-190" transform="rotate(${i*6})"/>`).join('');
+const full=$('full'),root=document.documentElement;
+document.querySelectorAll('.cor').forEach(c=>c.innerHTML=
+ twig(40,150,8,125,G,.1)+twig(60,165,48,120,S,.2)+twig(50,170,82,115,G,.3)+
+ flower(48,108,24,cream,.3)+flower(40,152,40,red,.4)+flower(94,166,30,pink,.5));
+for(const box of[hero,full])for(let i=0;i<10;i++){const p=document.createElement('i');p.className='petal';p.style.cssText=`left:${(i*37)%96}%;background:${pink[i%3]};animation-delay:${(box==hero?1.8:.2)+i*.45}s`;box.append(p)}
+
+const WAIT=4000; // через сколько мс после нажатия карточка раскрывается на весь экран
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=$('go');
+const done=()=>{window.FIELD?.stop();full.classList.remove('fly');hero.hidden=true;root.classList.remove('lock');scrollTo(0,0);full.classList.add('in');full.focus({preventScroll:true});seen.clear();hold=0;if(calm){ap.hidden=false;apFace()}else go1()};
+const grow=()=>{
+  const c=window.FIELD?FIELD.rect():$('card').getBoundingClientRect(),w=innerWidth,h=hero.clientHeight,q={duration:1200,easing:'cubic-bezier(.6,0,.2,1)',fill:'both'};
+  full.hidden=false;
+  if(calm||!full.animate)return done();
+  full.classList.add('fly');
+  const k=c.width*.86/$('in').offsetWidth,
+  A=full.animate([{left:c.left+'px',top:c.top+'px',width:c.width+'px',height:c.height+'px',opacity:0},{opacity:1,offset:.12},{left:0,top:0,width:w+'px',height:h+'px',opacity:1}],q),
+  B=$('in').animate([{transform:`scale(${k})`,opacity:0},{opacity:0,offset:.15},{opacity:1,offset:.55},{transform:'none',opacity:1}],q);
+  A.onfinish=()=>{done();A.cancel();B.cancel()};
+};
+const open=()=>{if(hero.classList.contains('open'))return;hero.classList.add('open');if(want)play();window.FIELD?FIELD.open(grow):setTimeout(grow,calm?0:WAIT)};
+$('stars').innerHTML=[[96,232,9],[508,226,12],[548,330,8],[40,390,11],[470,196,7],[150,206,8],[70,560,9],[532,540,10],[248,398,7],[362,486,8]].map(([x,y,q],i)=>`<g transform="translate(${x} ${y})"><path style="animation-delay:${i*.37}s" d="M0-${q}Q1-1 ${q} 0Q1 1 0 ${q}Q-1 1-${q} 0Q-1-1 0-${q}Z"/></g>`).join('');
+// лепестки из точки касания
+const burst=(x,y,n)=>{if(calm||!root.animate)return;for(let i=0;i<n;i++){const p=document.createElement('i'),a=Math.random()*6.28,d=60+Math.random()*170;p.className='fly1';p.style.cssText=`left:${x}px;top:${y}px;background:${[...pink,...cream][i%8]}`;document.body.append(p);
+ p.animate([{transform:'scale(.3)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d-40}px) rotate(${a*90}deg)`,opacity:1,offset:.4,easing:'ease-in'},{transform:`translate(${Math.cos(a)*d*1.3}px,${Math.sin(a)*d+280}px) rotate(${a*200}deg)`,opacity:0}],{duration:1900+Math.random()*900,easing:'cubic-bezier(.1,.7,.3,1)'}).onfinish=()=>p.remove()}};
+full.onclick=e=>{if(!e.target.closest('#dn'))burst(e.clientX,e.clientY,14)};
+$('yes').onchange=()=>{const b=$('yes').parentNode.getBoundingClientRect();burst(b.left+b.width/2,b.top+b.height/2,36)};
+// мягкое появление при прокрутке
+if(!calm&&'IntersectionObserver'in window){const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('sh');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ document.querySelectorAll('.band>.in>:not(hr):not(form),#own>div,#cg>div,#prog li,#f>*').forEach(e=>{if(e.matches('#own,#cg,ol'))return;if(e.matches('h2'))e.innerHTML=`<span class="hw">${e.innerHTML}</span>`;e.classList.add('rv');io.observe(e)})}
+const LINK=location.href.split(/[?#]/)[0],INV='Урматтуу туугандар! Курбанов Имарали менен Курбанова Гулчийра сиздерди 2027-жылдын 6-январында Азимбек менен Акылайдын үйлөнүү тоюна чакырышат.';
+$('share').href='https://api.whatsapp.com/send?text='+encodeURIComponent(INV+' Чакыруу: '+LINK);
+$('tg').href='https://t.me/share/url?url='+encodeURIComponent(LINK)+'&text='+encodeURIComponent(INV);
+$('lk').onclick=async()=>{try{await navigator.clipboard.writeText(LINK);$('lm').textContent='Шилтеме көчүрүлдү.'}catch{$('lm').textContent=LINK}};
+// музыка: кат ачылганда башталат
+const au=$('au'),mu=$('mu');let want=true,blocked=false;
+document.addEventListener('click',e=>{if(blocked&&want&&!e.target.closest('#mu')){e.snd=true;play()}},true);
+const face=()=>{const on=!au.paused;mu.classList.toggle('on',on);mu.setAttribute('aria-label',on?'Музыканы өчүрүү':'Музыканы күйгүзүү')};
+const play=()=>{mu.hidden=false;au.play().then(()=>{blocked=false},e=>{if(e.name=='NotAllowedError')blocked=true}).then(()=>{mu.classList.toggle('ask',blocked);face()})};
+au.volume=.55;au.onplay=au.onpause=face;
+mu.onclick=()=>{want=au.paused;want?play():au.pause()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)au.pause();else if(want&&!mu.hidden)play()});
+root.classList.add('lock');
+const SELF=6.5; // через сколько секунд конверт открывается сам
+let wait=0;setInterval(()=>{if(calm||document.hidden||hero.hidden||hero.classList.contains('open')){wait=0;return}wait+=.25;if(wait>=SELF)open()},250);
+go.onclick=open;
+// ===== Өзү жылуу: автопрокрутка =====
+const PACE=13;   // за сколько секунд проходит один экран: больше = медленнее
+const STOPS=[['full',5],['pair',5],['count',4],['mood',3]]; // остановки в секундах, чтобы успеть рассмотреть
+const ap=$('ap');let auto=false,pos=0,hold=0,prev=0,seen=new Set();
+const apFace=()=>{ap.classList.toggle('off',!auto);ap.setAttribute('aria-label',auto?'Токтотуу':'Улантуу')};
+const topOf=e=>e.getBoundingClientRect().top+scrollY;
+const endY=()=>Math.min(topOf($('rsvp')),root.scrollHeight-innerHeight);
+const glide=n=>{if(!auto)return;const dt=Math.max(0,(n-prev)/1000||0),e=Math.min(.25,dt);prev=n;
+  if(hold>0){hold-=Math.min(2,dt);pos=scrollY}else{
+    let to=pos+innerHeight/PACE*e;
+    for(const[id,sec]of STOPS){const el=$(id),y=Math.max(0,topOf(el)+Math.max(0,Math.min(el.offsetHeight-innerHeight,0)/2));if(!seen.has(id)&&to>=y-1){seen.add(id);if(y>=pos-2){to=Math.max(pos,y);hold=sec}}}
+    const E=endY();if(to>=E){scrollTo({top:E,behavior:'instant'});auto=false;ap.hidden=true;return}
+    pos=to;scrollTo({top:pos,behavior:'instant'})}
+  requestAnimationFrame(glide)};
+const go1=()=>{if(auto||!hero.hidden)return;if(scrollY>=endY()-4){ap.hidden=true;return}auto=true;ap.hidden=false;pos=scrollY;prev=performance.now();apFace();requestAnimationFrame(glide)};
+let soft=0;const halt=()=>{clearTimeout(soft);if(!auto)return;auto=false;hold=0;apFace()};
+const nudge=()=>{if(auto){halt();ap.dataset.soft=1}if(ap.dataset.soft){clearTimeout(soft);soft=setTimeout(()=>{delete ap.dataset.soft;if(!ap.hidden)go1()},4000)}};
+ap.onclick=()=>{delete ap.dataset.soft;auto?halt():go1()};
+for(const ev of['wheel','touchmove'])addEventListener(ev,nudge,{passive:true});
+addEventListener('keydown',e=>{if(/^(Arrow|Page|Home|End| )/.test(e.key)&&!e.target.closest('button,a,input,select,textarea'))halt()});
+addEventListener('focusin',e=>{if(e.target.matches('input,select,textarea')){delete ap.dataset.soft;halt()}});
+// касание экрана: пауза, ещё одно касание: дальше
+document.addEventListener('click',e=>{if(e.snd||!hero.hidden||ap.hidden||e.target.closest('a,button,input,select,textarea,label'))return;delete ap.dataset.soft;auto?halt():go1()});
+addEventListener('scroll',()=>{if(!auto&&hero.hidden)ap.hidden=scrollY>=endY()-4},{passive:true});
+$('dn').onclick=()=>{$('pair').scrollIntoView();seen.add('full');if(auto){seen.add('pair');hold=7}};
+$('again').onclick=()=>{auto=false;ap.hidden=true;full.hidden=true;full.classList.remove('in');hero.classList.remove('open');hero.hidden=false;window.FIELD?.reset();root.classList.add('lock');scrollTo({top:0,behavior:'instant'})};
+$('scene').onclick=$('fld')?$('fld').onclick=open:open;
+
+{const y=DATE.getFullYear(),m=DATE.getMonth(),n=new Date(y,m+1,0).getDate(),o=(new Date(y,m,1).getDay()+6)%7;
+$('cal').innerHTML=['ДШ','ШШ','ШР','БШ','ЖМ','ИШ','ЖК'].map((w,i)=>`<span class="w${i==6?' su':''}">${w}</span>`).join('')+'<span></span>'.repeat(o)+
+ Array.from({length:n},(_,i)=>i+1).map(k=>k==DATE.getDate()?`<span class="on"><svg viewBox="0 0 54 50"><path d="M27 48C8 34 1 25 1 15C1 6 8 1 15 1C20 1 25 4 27 9C29 4 34 1 39 1C46 1 53 6 53 15C53 25 46 34 27 48Z" fill="#7d1c35"/></svg><em>${k}</em></span>`:`<span${(o+k)%7==0?' class="su"':''}>${k}</span>`).join('')}
+const tick=()=>{const t=Math.max(0,Math.floor((DATE-Date.now())/1000));
+  if(!t)$('ct').textContent='той күнү келди';
+  [t/86400,t/3600%24,t/60%60,t%60].forEach((v,i)=>{v=Math.floor(v);$(['d','h1','m','s'][i]).textContent=v});
+  [...$('rod').children].forEach((p,i)=>p.classList.toggle('on',i<t%60))};
+tick();setInterval(tick,1000);
+
+const text=()=>{const w=$('w').value.trim();
+  return `Ассалому алейкум! Мен ${$('nm').value.trim()}. `+($('yes').checked?($('n').value=='1'?'Кудай буюрса, тойго келем.':`Кудай буюрса, тойго келебиз, ${$('n').value} кишибиз.`):'Тилекке каршы, тойго келе албайм.')+(w?` ${w}`:'')};
+const ok=()=>{if(!$('yes').checked&&!$('no').checked){$('msg').textContent='Адегенде келер-келбесиңизди тандаңыз.';return false}if($('nm').value.trim())return $('msg').textContent='',true;$('msg').textContent='Аты-жөнүңүздү жазып коюңузчу.';$('nm').focus();return false};
+$('f').onsubmit=e=>e.preventDefault();
+$('f').onchange=()=>{$('n').disabled=$('no').checked};
+const wl=()=>{$('wa').href='https://api.whatsapp.com/send?'+(PHONE?`phone=${PHONE}&`:'')+'text='+encodeURIComponent(text())};
+$('f').addEventListener('input',wl);wl();
+$('wa').onclick=e=>{if(!ok())e.preventDefault();else wl()};
+$('cp').onclick=async()=>{if(!ok())return;try{await navigator.clipboard.writeText(text());$('msg').textContent='Жооп көчүрүлдү, аны бизге каалаган мессенджерден жөнөтүңүз.'}catch{$('msg').textContent=text()}};
+}
+</script>
+
+</body></html>
